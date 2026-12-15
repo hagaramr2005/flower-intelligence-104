@@ -11,3 +11,51 @@ data/processed/*
 
 checkpoints/**/*.pt
 submission/*.zip
+
+# Python environments
+.venv/
+.flower-venv/
+venv/
+
+# Cache
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.cache/
+
+# Datasets
+data/raw/
+data/processed/
+
+# Model weights
+checkpoints/**/*.pt
+checkpoints/**/*.pth
+*.safetensors
+*.gguf
+
+# Temporary files
+*.tmp
+*.bak
+*.incomplete
+
+# Submission archives
+submission/
+*.zip
+
+# Old reports
+*_Progress_Report.pdf
+*_Progress_Report.docx
+
+# Maintenance
+apply_fixes.py
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+Thumbs.db
+.DS_Store
+/reports/Flower_Intelligence_104_Report.docx
