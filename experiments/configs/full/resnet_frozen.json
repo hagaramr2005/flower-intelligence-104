@@ -1,0 +1,16 @@
+{
+  "id": "resnet_frozen",
+  "architecture": "resnet",
+  "pretrained": true,
+  "augmentation": true,
+  "stage": "frozen",
+  "learning_rate": 0.001,
+  "batch_size": 48,
+  "weight_decay": 0.0001,
+  "dropout": 0.25,
+  "epochs": 3,
+  "image_size": 160,
+  "seed": 104,
+  "optimizer": "AdamW",
+  "parent": null
+}

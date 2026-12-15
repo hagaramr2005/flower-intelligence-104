@@ -1,0 +1,9 @@
+architecture,stage,image_size,batch_size,amp,deterministic_cudnn,layout,mean_step_ms,timed_steps
+custom_cnn,scratch,128,64,float16,true,channels_last,806.793,12
+custom_cnn,scratch,128,64,float16,true,NCHW,77.430,12
+vgg,finetune,128,48,float16,true,channels_last,54.752,5
+vgg,finetune,128,48,float16,true,NCHW,62.466,5
+resnet,finetune,160,48,float16,true,channels_last,62.475,5
+resnet,finetune,160,48,float16,true,NCHW,65.125,5
+googlenet,finetune,160,64,float16,true,channels_last,46.661,5
+googlenet,finetune,160,64,float16,true,NCHW,32.988,5

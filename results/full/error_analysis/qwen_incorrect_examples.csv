@@ -1,0 +1,9 @@
+image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,batch_size,model,raw_response,path,gpu_memory_bytes
+1779dd9f2cb9dba03d8bde,0,pink primrose,2,canterbury bells,,False,340.59739999793237,1,qwen2.5vl:3b,canterbury bells,test/0/1779dd9f2cb9dba03d8bde.png,3559915520
+387802bd823f7b7ba26c45,0,pink primrose,1,hard-leaved pocket orchid,,False,391.7954999997164,1,qwen2.5vl:3b,hard-leaved pocket orchid,test/0/387802bd823f7b7ba26c45.png,3559915520
+487a4130317ddfe8060c9e,0,pink primrose,-1,[invalid],,False,366.70150000281865,1,qwen2.5vl:3b,Oenothera speciosa,test/0/487a4130317ddfe8060c9e.png,3559915520
+6a7c5445320ee509915bf8,0,pink primrose,15,globe-flower,,False,335.8395999966888,1,qwen2.5vl:3b,globe-flower,test/0/6a7c5445320ee509915bf8.png,3559915520
+6d14a28a5ebb75df6c5f2d,0,pink primrose,23,red ginger,,False,332.2838000021875,1,qwen2.5vl:3b,red ginger,test/0/6d14a28a5ebb75df6c5f2d.png,3559915520
+fed9694db4b105aee0a878,0,pink primrose,49,common dandelion,,False,304.06029999721795,1,qwen2.5vl:3b,common dandelion,test/0/fed9694db4b105aee0a878.png,3559915520
+039b0b42042d370e1bb967,1,hard-leaved pocket orchid,0,pink primrose,,False,315.27989999449346,1,qwen2.5vl:3b,pink primrose,test/1/039b0b42042d370e1bb967.png,3559915520
+0e1e1a3e49cb4d93a8a3be,1,hard-leaved pocket orchid,5,tiger lily,,False,328.78870000422467,1,qwen2.5vl:3b,tiger lily,test/1/0e1e1a3e49cb4d93a8a3be.png,3559915520

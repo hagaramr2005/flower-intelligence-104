@@ -1,0 +1,14 @@
+[
+  {
+    "actual": "black-eyed susan",
+    "predicted": "sunflower",
+    "image_ids": ["5c890ca0bc1dce3ebaf21b", "5d36047b7fbb5e2185d23e", "5f6f487a226194df8419d9", "7b5b055ac61e31ef09fa6e"],
+    "observation": "Four black-eyed susan images predicted as sunflower show yellow or orange ray petals around dark centers. This shared visual pattern appears in both close-up and group photographs."
+  },
+  {
+    "actual": "wild geranium",
+    "predicted": "wild rose",
+    "image_ids": ["18ec79012cff355290f035", "3447ce31c7b41de76406cc", "46cfa99a4c8d11ff821e08", "62563dd87b2e7df0a01988"],
+    "observation": "The reviewed wild geranium images predicted as wild rose contain white, purple and magenta blooms. Two scenes show small blooms surrounded by foliage, and wires cross one scene. The framing leaves less space for visible flower details in those examples."
+  }
+]

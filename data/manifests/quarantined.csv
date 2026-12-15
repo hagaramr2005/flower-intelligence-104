@@ -1,0 +1,15 @@
+source_index,image_id,path,label,class_name,width,height,pixel_sha256,reason
+2048,1c65b17c5412c15797907a,train/14/1c65b17c5412c15797907a.png,14,yellow iris,192,192,a04eb361be050e993d0b665c51c58d2e4e866b252cc0476d0d33ec44f4138a17,same-class exact pixel duplicate
+3062,3bcc9a9016397cf4af59c7,train/29/3bcc9a9016397cf4af59c7.png,29,sweet william,192,192,cfe2d9bbe122dbad7ad0f04d54c17e703382bb84feb2e5bb0e04999fee0d523a,same-class exact pixel duplicate
+3223,89bba8d20e949fc3140691,train/30/89bba8d20e949fc3140691.png,30,carnation,192,192,436d7c05a9e3ebe87c69de49b88c2e8542a0c279605fcb887c15db99d17f9ec8,same-class exact pixel duplicate
+6204,8ed9939cd8870da3471d68,train/5/8ed9939cd8870da3471d68.png,5,tiger lily,192,192,1dbe17d11c31e4f54b5a66a6869e389d23d479bd88090d7e53eac7b93d268079,exact pixel duplicate of supplied test image
+7048,cdb2726377ec2d455c456d,train/53/cdb2726377ec2d455c456d.png,53,sunflower,192,192,932e356e910d2f10be046e4585b39b9101c2f2db75969c4d01fd20a866159a33,same-class exact pixel duplicate
+7031,c49647f49482adc55a65e1,train/53/c49647f49482adc55a65e1.png,53,sunflower,192,192,290c9dec4572e0f0c2145b1e8ff8f32a56c91f12b9c73fd8ccf7c7fcc6835432,exact pixel duplicate of supplied test image
+8182,851dd7580ed5dcdbff49fb,train/67/851dd7580ed5dcdbff49fb.png,67,iris,192,192,2e6d085962ce90d3682bb952a855e0e22d83e3f2663536ed7462fb99839b3712,same-class exact pixel duplicate
+8748,ba48cc160f855958431e76,train/68/ba48cc160f855958431e76.png,68,windflower,192,192,e76440e6cf05d70db209ea689d387c5101c16cf4152ef366d18daa9354451d0e,exact pixel duplicate of supplied test image
+10008,ff8effb9d6e0281617ea28,train/74/ff8effb9d6e0281617ea28.png,74,thorn apple,192,192,078591ae2ff9e173f85de4f9baebe9bf49f2a82738fcf9521957e18418946f0b,same-class exact pixel duplicate
+10579,1cb1cd7f2b0c25d02a13c2,train/78/1cb1cd7f2b0c25d02a13c2.png,78,toad lily,192,192,46825cd63cb88988d9b5cb8ec773b24dc77a156f06e363aeb9086236a61e4fd9,same-class exact pixel duplicate
+10747,ce088f167065a955603ee0,train/79/ce088f167065a955603ee0.png,79,anthurium,192,192,39edd4e6995320e33fff0f8e7a1e670d4f15521a3e3be29832ad4977b39539d8,same-class exact pixel duplicate
+11875,8212074c7d64af05e56500,train/9/8212074c7d64af05e56500.png,9,globe thistle,192,192,c0057b5e30198534d0be6f531e6b1b9bc184f65b55d9ab0541caf2accc90d17e,same-class exact pixel duplicate
+12251,a9c60577267752a2cd7b21,train/93/a9c60577267752a2cd7b21.png,93,foxglove,192,192,4aa81f58a33d10a37ee74b8b53c775f51236cc3d3074ef4c88c050dd00b8f793,same-class exact pixel duplicate
+12274,d6e07e756c2ec79c82e4d8,train/93/d6e07e756c2ec79c82e4d8.png,93,foxglove,192,192,40912aa9e72694b649d85667e3d7a3ccb8d34dfe9a8f557b30b35e70b7cce657,same-class exact pixel duplicate

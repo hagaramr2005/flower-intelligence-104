@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "config": {
+    "id": "custom_lr",
+    "architecture": "custom_cnn",
+    "pretrained": false,
+    "augmentation": true,
+    "stage": "scratch",
+    "learning_rate": 0.0003,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 4,
+    "image_size": 128,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": null
+  },
+  "best_epoch": 4,
+  "last_epoch": 4
+}

@@ -1,0 +1,13 @@
+{
+  "file": "epoch-004.pt",
+  "epoch": 4,
+  "train_loss": 2.7357334290059856,
+  "validation_loss": 2.7283772658702903,
+  "train_accuracy": 0.30968501619075656,
+  "validation_accuracy": 0.2986656200941915,
+  "validation_macro_f1": 0.12740464614639754,
+  "seconds": 15.35649750000448,
+  "gpu_peak_allocated_bytes": 715657216,
+  "microbatch": 64,
+  "tensor_layout": "NCHW"
+}

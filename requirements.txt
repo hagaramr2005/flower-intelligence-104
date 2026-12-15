@@ -1,0 +1,18 @@
+# Install the matched accelerator-specific PyTorch pair first. See README.
+torch>=2.10,<2.12
+torchvision>=0.25,<0.27
+numpy>=2.2,<3
+Pillow>=10.4,<13
+scikit-learn>=1.6,<2
+matplotlib>=3.9,<4
+pandas>=2.2,<4
+psutil>=6,<8
+huggingface-hub>=0.36,<2
+transformers>=5.10,<5.11
+accelerate>=1.10,<2
+reportlab>=4.4,<5
+python-docx>=1.1,<2
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+ipykernel>=6,<8
+pytest>=8,<10

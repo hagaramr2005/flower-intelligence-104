@@ -1,0 +1,9 @@
+image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,model,path
+59a716b14ff8cb825ba2b7,0,pink primrose,103,wild rose,0.8167235851287842,False,28.84529999573715,googlenet,test/0/59a716b14ff8cb825ba2b7.png
+895d98ec6c75f51ecac9ec,0,pink primrose,75,morning glory,0.43200236558914185,False,29.16919999552192,googlenet,test/0/895d98ec6c75f51ecac9ec.png
+9cbdc3b86a606f3729f4eb,0,pink primrose,67,iris,0.6790278553962708,False,35.12990000308491,googlenet,test/0/9cbdc3b86a606f3729f4eb.png
+ab563581164910f57d38c6,0,pink primrose,54,lilac hibiscus,0.3342933654785156,False,30.201300003682263,googlenet,test/0/ab563581164910f57d38c6.png
+fed9694db4b105aee0a878,0,pink primrose,4,wild geranium,0.32027918100357056,False,34.7708999979659,googlenet,test/0/fed9694db4b105aee0a878.png
+9cadfe16940a4e4d08d42c,1,hard-leaved pocket orchid,96,mallow,0.10779394209384918,False,38.43439999764087,googlenet,test/1/9cadfe16940a4e4d08d42c.png
+02338bd39baae7b875cb3f,10,snapdragon,79,anthurium,0.28182464838027954,False,32.22329999698559,googlenet,test/10/02338bd39baae7b875cb3f.png
+10e9dc50d46b32786e4717,10,snapdragon,73,rose,0.27544358372688293,False,36.90759999881266,googlenet,test/10/10e9dc50d46b32786e4717.png

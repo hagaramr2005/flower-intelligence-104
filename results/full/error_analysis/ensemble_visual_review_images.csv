@@ -1,0 +1,9 @@
+image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,model,path
+5c890ca0bc1dce3ebaf21b,62,black-eyed susan,53,sunflower,0.5050702537193521,False,73.00720000057481,ensemble,test/62/5c890ca0bc1dce3ebaf21b.png
+5d36047b7fbb5e2185d23e,62,black-eyed susan,53,sunflower,0.6083767319096477,False,90.71950001089135,ensemble,test/62/5d36047b7fbb5e2185d23e.png
+5f6f487a226194df8419d9,62,black-eyed susan,53,sunflower,0.7030577391836327,False,84.16289999877336,ensemble,test/62/5f6f487a226194df8419d9.png
+7b5b055ac61e31ef09fa6e,62,black-eyed susan,53,sunflower,0.38688687085227436,False,82.35089998925105,ensemble,test/62/7b5b055ac61e31ef09fa6e.png
+18ec79012cff355290f035,4,wild geranium,103,wild rose,0.2792165668458084,False,74.45540000480833,ensemble,test/4/18ec79012cff355290f035.png
+3447ce31c7b41de76406cc,4,wild geranium,103,wild rose,0.6105457961633235,False,88.00530000735307,ensemble,test/4/3447ce31c7b41de76406cc.png
+46cfa99a4c8d11ff821e08,4,wild geranium,103,wild rose,0.5996273718824234,False,81.90090000425698,ensemble,test/4/46cfa99a4c8d11ff821e08.png
+62563dd87b2e7df0a01988,4,wild geranium,103,wild rose,0.6869112374971384,False,69.93730000249343,ensemble,test/4/62563dd87b2e7df0a01988.png

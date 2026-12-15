@@ -1,0 +1,75 @@
+{
+  "experiment": {
+    "id": "vgg_frozen",
+    "architecture": "vgg",
+    "pretrained": true,
+    "augmentation": true,
+    "stage": "frozen",
+    "learning_rate": 0.001,
+    "batch_size": 48,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 3,
+    "image_size": 128,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": null
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 3.331059574624669,
+      "validation_loss": 2.4677726709674253,
+      "train_accuracy": 0.2638602688646845,
+      "validation_accuracy": 0.4379905808477237,
+      "validation_macro_f1": 0.25794372830562967,
+      "seconds": 16.3135198999953,
+      "gpu_peak_allocated_bytes": 314641408,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.320598636358061,
+      "validation_loss": 1.9559634701236264,
+      "train_accuracy": 0.4648219016779511,
+      "validation_accuracy": 0.5306122448979592,
+      "validation_macro_f1": 0.3972758058594789,
+      "seconds": 16.221614399997634,
+      "gpu_peak_allocated_bytes": 314641408,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.9548433513639485,
+      "validation_loss": 1.7179263607486264,
+      "train_accuracy": 0.5314493180257089,
+      "validation_accuracy": 0.5851648351648352,
+      "validation_macro_f1": 0.4907443976476017,
+      "seconds": 16.132425100004184,
+      "gpu_peak_allocated_bytes": 314641408,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    }
+  ],
+  "best": {
+    "epoch": 3,
+    "train_loss": 1.9548433513639485,
+    "validation_loss": 1.7179263607486264,
+    "train_accuracy": 0.5314493180257089,
+    "validation_accuracy": 0.5851648351648352,
+    "validation_macro_f1": 0.4907443976476017,
+    "seconds": 16.132425100004184,
+    "gpu_peak_allocated_bytes": 314641408,
+    "microbatch": 48,
+    "tensor_layout": "channels-last"
+  },
+  "checkpoint": "checkpoints/vgg/full/vgg_frozen/epoch-003.pt",
+  "training_seconds": 48.66755939999712,
+  "parameters": 14768040,
+  "trainable": {
+    "classifier.1.weight": 53248,
+    "classifier.1.bias": 104
+  }
+}

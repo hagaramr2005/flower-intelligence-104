@@ -1,0 +1,93 @@
+{
+  "experiment": {
+    "id": "googlenet_fine",
+    "architecture": "googlenet",
+    "pretrained": true,
+    "augmentation": true,
+    "stage": "finetune",
+    "learning_rate": 0.0001,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 3,
+    "image_size": 160,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": "googlenet_frozen"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.1457596431594053,
+      "validation_loss": 1.1863980136074863,
+      "train_accuracy": 0.7243646354626632,
+      "validation_accuracy": 0.7056514913657771,
+      "validation_macro_f1": 0.6400032160661102,
+      "seconds": 8.999677700005122,
+      "gpu_peak_allocated_bytes": 222089728,
+      "microbatch": 64,
+      "tensor_layout": "NCHW"
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.9400521331628398,
+      "validation_loss": 1.090259689738275,
+      "train_accuracy": 0.7785300755568639,
+      "validation_accuracy": 0.7213500784929356,
+      "validation_macro_f1": 0.6791087634447757,
+      "seconds": 8.866803900004015,
+      "gpu_peak_allocated_bytes": 222089728,
+      "microbatch": 64,
+      "tensor_layout": "NCHW"
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.8424775268926014,
+      "validation_loss": 1.0302519745879122,
+      "train_accuracy": 0.7988421155921892,
+      "validation_accuracy": 0.7331240188383046,
+      "validation_macro_f1": 0.6928076815668793,
+      "seconds": 8.793683600000804,
+      "gpu_peak_allocated_bytes": 222089728,
+      "microbatch": 64,
+      "tensor_layout": "NCHW"
+    }
+  ],
+  "best": {
+    "epoch": 3,
+    "train_loss": 0.8424775268926014,
+    "validation_loss": 1.0302519745879122,
+    "train_accuracy": 0.7988421155921892,
+    "validation_accuracy": 0.7331240188383046,
+    "validation_macro_f1": 0.6928076815668793,
+    "seconds": 8.793683600000804,
+    "gpu_peak_allocated_bytes": 222089728,
+    "microbatch": 64,
+    "tensor_layout": "NCHW"
+  },
+  "checkpoint": "checkpoints/googlenet/full/googlenet_fine/epoch-003.pt",
+  "training_seconds": 26.660165200009942,
+  "parameters": 5706504,
+  "trainable": {
+    "inception5b.branch1.conv.weight": 319488,
+    "inception5b.branch1.bn.weight": 384,
+    "inception5b.branch1.bn.bias": 384,
+    "inception5b.branch2.0.conv.weight": 159744,
+    "inception5b.branch2.0.bn.weight": 192,
+    "inception5b.branch2.0.bn.bias": 192,
+    "inception5b.branch2.1.conv.weight": 663552,
+    "inception5b.branch2.1.bn.weight": 384,
+    "inception5b.branch2.1.bn.bias": 384,
+    "inception5b.branch3.0.conv.weight": 39936,
+    "inception5b.branch3.0.bn.weight": 48,
+    "inception5b.branch3.0.bn.bias": 48,
+    "inception5b.branch3.1.conv.weight": 55296,
+    "inception5b.branch3.1.bn.weight": 128,
+    "inception5b.branch3.1.bn.bias": 128,
+    "inception5b.branch4.1.conv.weight": 106496,
+    "inception5b.branch4.1.bn.weight": 128,
+    "inception5b.branch4.1.bn.bias": 128,
+    "fc.1.weight": 106496,
+    "fc.1.bias": 104
+  }
+}

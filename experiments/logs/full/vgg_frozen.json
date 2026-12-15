@@ -1,0 +1,21 @@
+{
+  "status": "completed",
+  "config": {
+    "id": "vgg_frozen",
+    "architecture": "vgg",
+    "pretrained": true,
+    "augmentation": true,
+    "stage": "frozen",
+    "learning_rate": 0.001,
+    "batch_size": 48,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 3,
+    "image_size": 128,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": null
+  },
+  "best_epoch": 3,
+  "last_epoch": 3
+}

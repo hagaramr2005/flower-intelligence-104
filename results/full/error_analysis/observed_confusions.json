@@ -1,0 +1,284 @@
+{
+  "custom_cnn": {
+    "most_confused": [
+      {
+        "actual": "wild geranium",
+        "predicted": "wild rose",
+        "count": 90
+      },
+      {
+        "actual": "pink primrose",
+        "predicted": "wild rose",
+        "count": 57
+      },
+      {
+        "actual": "windflower",
+        "predicted": "wild rose",
+        "count": 44
+      },
+      {
+        "actual": "common dandelion",
+        "predicted": "buttercup",
+        "count": 32
+      },
+      {
+        "actual": "sunflower",
+        "predicted": "yellow iris",
+        "count": 31
+      }
+    ],
+    "invalid_count": 0,
+    "training_support_cutoff": 70.5,
+    "training_support_bands": {
+      "at_or_below_median": {
+        "classes": 52,
+        "test_images": 609,
+        "mean_class_recall": 0.10353672879408174
+      },
+      "above_median": {
+        "classes": 52,
+        "test_images": 3103,
+        "mean_class_recall": 0.22659391781966287
+      }
+    }
+  },
+  "vgg": {
+    "most_confused": [
+      {
+        "actual": "wild geranium",
+        "predicted": "wild rose",
+        "count": 26
+      },
+      {
+        "actual": "wild geranium",
+        "predicted": "iris",
+        "count": 12
+      },
+      {
+        "actual": "wild rose",
+        "predicted": "windflower",
+        "count": 9
+      },
+      {
+        "actual": "common tulip",
+        "predicted": "rose",
+        "count": 9
+      },
+      {
+        "actual": "common dandelion",
+        "predicted": "sunflower",
+        "count": 9
+      }
+    ],
+    "invalid_count": 0,
+    "training_support_cutoff": 70.5,
+    "training_support_bands": {
+      "at_or_below_median": {
+        "classes": 52,
+        "test_images": 609,
+        "mean_class_recall": 0.6808348548761445
+      },
+      "above_median": {
+        "classes": 52,
+        "test_images": 3103,
+        "mean_class_recall": 0.7156582112561938
+      }
+    }
+  },
+  "resnet": {
+    "most_confused": [
+      {
+        "actual": "wild geranium",
+        "predicted": "wild rose",
+        "count": 10
+      },
+      {
+        "actual": "pink primrose",
+        "predicted": "wild geranium",
+        "count": 8
+      },
+      {
+        "actual": "morning glory",
+        "predicted": "wild rose",
+        "count": 6
+      },
+      {
+        "actual": "rose",
+        "predicted": "common tulip",
+        "count": 6
+      },
+      {
+        "actual": "windflower",
+        "predicted": "wild geranium",
+        "count": 6
+      }
+    ],
+    "invalid_count": 0,
+    "training_support_cutoff": 70.5,
+    "training_support_bands": {
+      "at_or_below_median": {
+        "classes": 52,
+        "test_images": 609,
+        "mean_class_recall": 0.7305310639586657
+      },
+      "above_median": {
+        "classes": 52,
+        "test_images": 3103,
+        "mean_class_recall": 0.7933244677581818
+      }
+    }
+  },
+  "googlenet": {
+    "most_confused": [
+      {
+        "actual": "wild geranium",
+        "predicted": "wild rose",
+        "count": 15
+      },
+      {
+        "actual": "wild rose",
+        "predicted": "wild geranium",
+        "count": 8
+      },
+      {
+        "actual": "morning glory",
+        "predicted": "wild rose",
+        "count": 8
+      },
+      {
+        "actual": "carnation",
+        "predicted": "rose",
+        "count": 8
+      },
+      {
+        "actual": "common tulip",
+        "predicted": "rose",
+        "count": 7
+      }
+    ],
+    "invalid_count": 0,
+    "training_support_cutoff": 70.5,
+    "training_support_bands": {
+      "at_or_below_median": {
+        "classes": 52,
+        "test_images": 609,
+        "mean_class_recall": 0.7076955582753093
+      },
+      "above_median": {
+        "classes": 52,
+        "test_images": 3103,
+        "mean_class_recall": 0.7181022993824336
+      }
+    }
+  },
+  "qwen": {
+    "most_confused": [
+      {
+        "actual": "wild rose",
+        "predicted": "pink primrose",
+        "count": 112
+      },
+      {
+        "actual": "iris",
+        "predicted": "hard-leaved pocket orchid",
+        "count": 82
+      },
+      {
+        "actual": "common dandelion",
+        "predicted": "daisy",
+        "count": 64
+      },
+      {
+        "actual": "wild geranium",
+        "predicted": "red ginger",
+        "count": 51
+      },
+      {
+        "actual": "rose",
+        "predicted": "red ginger",
+        "count": 48
+      }
+    ],
+    "invalid_count": 263,
+    "training_support_cutoff": 70.5,
+    "training_support_bands": {
+      "at_or_below_median": {
+        "classes": 52,
+        "test_images": 609,
+        "mean_class_recall": 0.21984719874142952
+      },
+      "above_median": {
+        "classes": 52,
+        "test_images": 3103,
+        "mean_class_recall": 0.32147566835975366
+      }
+    }
+  },
+  "ensemble": {
+    "most_confused": [
+      {
+        "actual": "wild geranium",
+        "predicted": "wild rose",
+        "count": 10
+      },
+      {
+        "actual": "wild pansy",
+        "predicted": "wild geranium",
+        "count": 7
+      },
+      {
+        "actual": "morning glory",
+        "predicted": "wild rose",
+        "count": 6
+      },
+      {
+        "actual": "rose",
+        "predicted": "common tulip",
+        "count": 6
+      },
+      {
+        "actual": "windflower",
+        "predicted": "wild geranium",
+        "count": 6
+      }
+    ],
+    "invalid_count": 0,
+    "training_support_cutoff": 70.5,
+    "training_support_bands": {
+      "at_or_below_median": {
+        "classes": 52,
+        "test_images": 609,
+        "mean_class_recall": 0.7744604091860879
+      },
+      "above_median": {
+        "classes": 52,
+        "test_images": 3103,
+        "mean_class_recall": 0.8171362590880755
+      }
+    },
+    "visual_review": [
+      {
+        "actual": "black-eyed susan",
+        "predicted": "sunflower",
+        "image_ids": [
+          "5c890ca0bc1dce3ebaf21b",
+          "5d36047b7fbb5e2185d23e",
+          "5f6f487a226194df8419d9",
+          "7b5b055ac61e31ef09fa6e"
+        ],
+        "observation": "Four black-eyed susan images predicted as sunflower show yellow or orange ray petals around dark centers. This shared visual pattern appears in both close-up and group photographs."
+      },
+      {
+        "actual": "wild geranium",
+        "predicted": "wild rose",
+        "image_ids": [
+          "18ec79012cff355290f035",
+          "3447ce31c7b41de76406cc",
+          "46cfa99a4c8d11ff821e08",
+          "62563dd87b2e7df0a01988"
+        ],
+        "observation": "The reviewed wild geranium images predicted as wild rose contain white, purple and magenta blooms. Two scenes show small blooms surrounded by foliage, and wires cross one scene. The framing leaves less space for visible flower details in those examples."
+      }
+    ]
+  }
+}

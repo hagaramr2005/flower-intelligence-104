@@ -1,0 +1,75 @@
+{
+  "experiment": {
+    "id": "googlenet_frozen",
+    "architecture": "googlenet",
+    "pretrained": true,
+    "augmentation": true,
+    "stage": "frozen",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 3,
+    "image_size": 160,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": null
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 2.815126781596507,
+      "validation_loss": 1.9298808578419349,
+      "train_accuracy": 0.365420469041311,
+      "validation_accuracy": 0.5557299843014128,
+      "validation_macro_f1": 0.3975425292156955,
+      "seconds": 8.838584199998877,
+      "gpu_peak_allocated_bytes": 210108928,
+      "microbatch": 64,
+      "tensor_layout": "NCHW"
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.6921502428613482,
+      "validation_loss": 1.520676449666405,
+      "train_accuracy": 0.5953292120498479,
+      "validation_accuracy": 0.6354003139717426,
+      "validation_macro_f1": 0.5541529607509298,
+      "seconds": 8.491371199997957,
+      "gpu_peak_allocated_bytes": 210108928,
+      "microbatch": 64,
+      "tensor_layout": "NCHW"
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.3794540870927778,
+      "validation_loss": 1.3630473617481849,
+      "train_accuracy": 0.6611716220194289,
+      "validation_accuracy": 0.6609105180533752,
+      "validation_macro_f1": 0.5954977386755052,
+      "seconds": 8.571546300008777,
+      "gpu_peak_allocated_bytes": 210108928,
+      "microbatch": 64,
+      "tensor_layout": "NCHW"
+    }
+  ],
+  "best": {
+    "epoch": 3,
+    "train_loss": 1.3794540870927778,
+    "validation_loss": 1.3630473617481849,
+    "train_accuracy": 0.6611716220194289,
+    "validation_accuracy": 0.6609105180533752,
+    "validation_macro_f1": 0.5954977386755052,
+    "seconds": 8.571546300008777,
+    "gpu_peak_allocated_bytes": 210108928,
+    "microbatch": 64,
+    "tensor_layout": "NCHW"
+  },
+  "checkpoint": "checkpoints/googlenet/full/googlenet_frozen/epoch-003.pt",
+  "training_seconds": 25.90150170000561,
+  "parameters": 5706504,
+  "trainable": {
+    "fc.1.weight": 106496,
+    "fc.1.bias": 104
+  }
+}

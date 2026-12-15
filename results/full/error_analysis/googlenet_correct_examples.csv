@@ -1,0 +1,9 @@
+image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,model,path
+0290610b8152675579a541,0,pink primrose,0,pink primrose,0.8017411231994629,True,25.828799996816088,googlenet,test/0/0290610b8152675579a541.png
+039b0b42042d370e1bb967,1,hard-leaved pocket orchid,1,hard-leaved pocket orchid,0.673857569694519,True,31.891600003291387,googlenet,test/1/039b0b42042d370e1bb967.png
+07c61f7084ef36132e751f,10,snapdragon,10,snapdragon,0.28264304995536804,True,42.919800005620345,googlenet,test/10/07c61f7084ef36132e751f.png
+33f6605fae2a49bab2f673,100,trumpet creeper,100,trumpet creeper,0.2862011790275574,True,28.130400001828093,googlenet,test/100/33f6605fae2a49bab2f673.png
+213d02bbb763c3f194e2fe,101,blackberry lily,101,blackberry lily,0.909675121307373,True,23.2218000019202,googlenet,test/101/213d02bbb763c3f194e2fe.png
+01d8a5e0095927376491a3,102,common tulip,102,common tulip,0.7785228490829468,True,28.84510000149021,googlenet,test/102/01d8a5e0095927376491a3.png
+00d6153dee7ea5b9394450,103,wild rose,103,wild rose,0.9487141370773315,True,33.799199998611584,googlenet,test/103/00d6153dee7ea5b9394450.png
+2130260767db45b1471a48,11,colt's foot,11,colt's foot,0.859150767326355,True,25.257799999963026,googlenet,test/11/2130260767db45b1471a48.png

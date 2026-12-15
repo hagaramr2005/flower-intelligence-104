@@ -1,0 +1,16 @@
+{
+  "accuracy": 0.2990580847723705,
+  "macro_f1": 0.24505143858952808,
+  "macro_precision": 0.38193907764600454,
+  "macro_recall": 0.2659047212977184,
+  "weighted_f1": 0.31330306118738044,
+  "invalid_rate": 0.07849293563579278,
+  "images": 2548,
+  "inference_ms": 436.75526644441345,
+  "gpu_memory_bytes": 3578789888,
+  "gpu_memory_measurement": "NVIDIA device VRAM difference before loading and after warm-up",
+  "model_bytes": 3200614720,
+  "model_id": "qwen2.5vl:3b",
+  "revision": "85ba0d3634ea7ffa04c0d5d39d7830c94a69c5c63fdb5e4bf1af6251440aae96",
+  "prompt": "B"
+}

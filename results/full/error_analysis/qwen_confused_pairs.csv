@@ -1,0 +1,16 @@
+actual,predicted,count,fraction_of_actual_class
+wild rose,pink primrose,112,0.5185185185185185
+iris,hard-leaved pocket orchid,82,0.35964912280701755
+common dandelion,daisy,64,0.3902439024390244
+wild geranium,red ginger,51,0.24878048780487805
+rose,red ginger,48,0.3582089552238806
+common tulip,tiger lily,46,0.40350877192982454
+iris,globe-flower,43,0.18859649122807018
+spear thistle,canterbury bells,40,0.5194805194805194
+wild geranium,hard-leaved pocket orchid,39,0.1902439024390244
+wild rose,red ginger,38,0.17592592592592593
+spear thistle,globe thistle,36,0.4675324675324675
+rose,pink primrose,35,0.26119402985074625
+buttercup,yellow iris,27,0.35526315789473684
+bee balm,monkshood,25,0.78125
+morning glory,daisy,25,0.2808988764044944

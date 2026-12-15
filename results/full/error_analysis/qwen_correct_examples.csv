@@ -1,0 +1,9 @@
+image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,batch_size,model,raw_response,path,gpu_memory_bytes
+0290610b8152675579a541,0,pink primrose,0,pink primrose,,True,360.7978000000003,1,qwen2.5vl:3b,pink primrose,test/0/0290610b8152675579a541.png,3559915520
+5e879b73e80f409805d429,1,hard-leaved pocket orchid,1,hard-leaved pocket orchid,,True,344.8308000006364,1,qwen2.5vl:3b,hard-leaved pocket orchid,test/1/5e879b73e80f409805d429.png,3559915520
+172755d7d376813703405b,10,snapdragon,10,snapdragon,,True,292.8152000022237,1,qwen2.5vl:3b,snapdragon,test/10/172755d7d376813703405b.png,3559915520
+213d02bbb763c3f194e2fe,101,blackberry lily,101,blackberry lily,,True,343.7354999987292,1,qwen2.5vl:3b,blackberry lily,test/101/213d02bbb763c3f194e2fe.png,3559915520
+0503b1be70cfcb00f2a9a5,103,wild rose,103,wild rose,,True,339.5075999942492,1,qwen2.5vl:3b,wild rose,test/103/0503b1be70cfcb00f2a9a5.png,3559915520
+2130260767db45b1471a48,11,colt's foot,11,colt's foot,,True,343.86990000348305,1,qwen2.5vl:3b,Colt's foot,test/11/2130260767db45b1471a48.png,3559915520
+1d64bd81200044dafee1cc,12,king protea,12,king protea,,True,354.73970000020927,1,qwen2.5vl:3b,king protea,test/12/1d64bd81200044dafee1cc.png,3559915520
+0ce945f0cde2d0946862f4,14,yellow iris,14,yellow iris,,True,305.8353000014904,1,qwen2.5vl:3b,yellow iris,test/14/0ce945f0cde2d0946862f4.png,3559915520

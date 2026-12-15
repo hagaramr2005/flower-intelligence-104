@@ -1,0 +1,9 @@
+image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,model,path
+2d531e8ec0ba705b329df6,0,pink primrose,0,pink primrose,0.6533792614936829,True,7.492200005799532,custom_cnn,test/0/2d531e8ec0ba705b329df6.png
+dbce514ed3c7f359e40e10,10,snapdragon,10,snapdragon,0.15852540731430054,True,7.672899999306537,custom_cnn,test/10/dbce514ed3c7f359e40e10.png
+041a973e3e80d17e2b7f65,102,common tulip,102,common tulip,0.3618294894695282,True,7.568900000478607,custom_cnn,test/102/041a973e3e80d17e2b7f65.png
+0096a61c495564444a1e04,103,wild rose,103,wild rose,0.19069577753543854,True,8.27650000428548,custom_cnn,test/103/0096a61c495564444a1e04.png
+1d64bd81200044dafee1cc,12,king protea,12,king protea,0.2713523805141449,True,9.27370000135852,custom_cnn,test/12/1d64bd81200044dafee1cc.png
+016dd3a20b30bc2fb8b95b,13,spear thistle,13,spear thistle,0.16835129261016846,True,7.503200002247468,custom_cnn,test/13/016dd3a20b30bc2fb8b95b.png
+06647d0ad72a73bb9902b2,14,yellow iris,14,yellow iris,0.8122878074645996,True,5.721599998651072,custom_cnn,test/14/06647d0ad72a73bb9902b2.png
+1d81beb9521cad7728c619,16,purple coneflower,16,purple coneflower,0.4318290650844574,True,8.34999999642605,custom_cnn,test/16/1d81beb9521cad7728c619.png

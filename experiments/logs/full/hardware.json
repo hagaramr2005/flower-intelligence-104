@@ -1,0 +1,19 @@
+{
+  "os": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.0",
+  "cpu": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "logical_cpu_count": 20,
+  "physical_cpu_count": 14,
+  "ram_bytes": 16873545728,
+  "ram_available_bytes": 883748864,
+  "disk_free_bytes": 8888446976,
+  "torch": "2.10.0+cu128",
+  "torchvision": "0.25.0+cu128",
+  "torch_cuda": "12.8",
+  "device": "cuda",
+  "cnn_amp": "float16",
+  "cudnn_deterministic": true,
+  "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+  "vram_bytes": 6441926656,
+  "cudnn": 91002
+}

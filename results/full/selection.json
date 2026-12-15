@@ -1,0 +1,505 @@
+{
+  "profile": "full",
+  "selection_split": "validation",
+  "dataset_sha256": {
+    "class_to_idx.json": "23b05784ce316d2d63804ead123d6c50ea1c21ac1154a0ab79239a6ac8a79a80",
+    "idx_to_class.json": "aa5eebfa954f1cd89c4393efb2e68428afed166de6aca50fd392ec1ff34ab1bc",
+    "train_manifest.csv": "f4f751611710747fe199b351abcaa76a54397087d88c23d85d38905806027554",
+    "validation_manifest.csv": "fe856ec27aa09b8b05d806076accc008a76c144194aad91be179ffac662caa7d",
+    "test_manifest.csv": "d4a9a13debe42c662a1fd05589cfdc84bc84b8bb9e6b4a07180b53f0403bb1d6"
+  },
+  "cnn": {
+    "custom_cnn": {
+      "experiment": {
+        "id": "custom_noaug",
+        "architecture": "custom_cnn",
+        "pretrained": false,
+        "augmentation": false,
+        "stage": "scratch",
+        "learning_rate": 0.001,
+        "batch_size": 64,
+        "weight_decay": 0.0001,
+        "dropout": 0.25,
+        "epochs": 4,
+        "image_size": 128,
+        "seed": 104,
+        "optimizer": "AdamW",
+        "parent": null
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 3.4987005997939358,
+          "validation_loss": 3.0584745541846545,
+          "train_accuracy": 0.16465508782258856,
+          "validation_accuracy": 0.22802197802197802,
+          "validation_macro_f1": 0.04756441999780617,
+          "seconds": 70.16533950000303,
+          "gpu_peak_allocated_bytes": 715786752,
+          "microbatch": 64,
+          "tensor_layout": "NCHW"
+        },
+        {
+          "epoch": 2,
+          "train_loss": 2.9704742925743304,
+          "validation_loss": 2.9129901209281788,
+          "train_accuracy": 0.2387400647630262,
+          "validation_accuracy": 0.24529042386185243,
+          "validation_macro_f1": 0.08216904302767049,
+          "seconds": 17.59652790000837,
+          "gpu_peak_allocated_bytes": 715786752,
+          "microbatch": 64,
+          "tensor_layout": "NCHW"
+        },
+        {
+          "epoch": 3,
+          "train_loss": 2.705495542942302,
+          "validation_loss": 2.6084582270408165,
+          "train_accuracy": 0.29172799528996174,
+          "validation_accuracy": 0.3033751962323391,
+          "validation_macro_f1": 0.12642043862547453,
+          "seconds": 14.679448900002171,
+          "gpu_peak_allocated_bytes": 715786752,
+          "microbatch": 64,
+          "tensor_layout": "NCHW"
+        },
+        {
+          "epoch": 4,
+          "train_loss": 2.468032071803552,
+          "validation_loss": 2.677952836783752,
+          "train_accuracy": 0.3527622411932097,
+          "validation_accuracy": 0.29748822605965464,
+          "validation_macro_f1": 0.14321849042376641,
+          "seconds": 14.438769300002605,
+          "gpu_peak_allocated_bytes": 715786752,
+          "microbatch": 64,
+          "tensor_layout": "NCHW"
+        }
+      ],
+      "best": {
+        "epoch": 4,
+        "train_loss": 2.468032071803552,
+        "validation_loss": 2.677952836783752,
+        "train_accuracy": 0.3527622411932097,
+        "validation_accuracy": 0.29748822605965464,
+        "validation_macro_f1": 0.14321849042376641,
+        "seconds": 14.438769300002605,
+        "gpu_peak_allocated_bytes": 715786752,
+        "microbatch": 64,
+        "tensor_layout": "NCHW"
+      },
+      "checkpoint": "checkpoints/custom_cnn/full/custom_noaug/epoch-004.pt",
+      "training_seconds": 116.88008560001617,
+      "parameters": 612424,
+      "trainable": {
+        "features.0.weight": 864,
+        "features.1.weight": 32,
+        "features.1.bias": 32,
+        "features.3.weight": 2304,
+        "features.4.weight": 32,
+        "features.4.bias": 32,
+        "features.7.weight": 18432,
+        "features.8.weight": 64,
+        "features.8.bias": 64,
+        "features.10.weight": 9216,
+        "features.11.weight": 64,
+        "features.11.bias": 64,
+        "features.14.weight": 73728,
+        "features.15.weight": 128,
+        "features.15.bias": 128,
+        "features.17.weight": 36864,
+        "features.18.weight": 128,
+        "features.18.bias": 128,
+        "features.21.weight": 294912,
+        "features.22.weight": 256,
+        "features.22.bias": 256,
+        "features.24.weight": 147456,
+        "features.25.weight": 256,
+        "features.25.bias": 256,
+        "classifier.3.weight": 26624,
+        "classifier.3.bias": 104
+      }
+    },
+    "vgg": {
+      "experiment": {
+        "id": "vgg_lr",
+        "architecture": "vgg",
+        "pretrained": true,
+        "augmentation": true,
+        "stage": "finetune",
+        "learning_rate": 0.0003,
+        "batch_size": 48,
+        "weight_decay": 0.0001,
+        "dropout": 0.25,
+        "epochs": 3,
+        "image_size": 128,
+        "seed": 104,
+        "optimizer": "AdamW",
+        "parent": "vgg_frozen"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 1.2417771731797664,
+          "validation_loss": 1.091759889803277,
+          "train_accuracy": 0.6621528799921499,
+          "validation_accuracy": 0.7048665620094191,
+          "validation_macro_f1": 0.6421476092147795,
+          "seconds": 15.806238599994686,
+          "gpu_peak_allocated_bytes": 333519872,
+          "microbatch": 48,
+          "tensor_layout": "channels-last"
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.9107844850848789,
+          "validation_loss": 0.9670362247964089,
+          "train_accuracy": 0.7427141595525464,
+          "validation_accuracy": 0.7401883830455259,
+          "validation_macro_f1": 0.6985535926770319,
+          "seconds": 15.793243899999652,
+          "gpu_peak_allocated_bytes": 333519872,
+          "microbatch": 48,
+          "tensor_layout": "channels-last"
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.746161738528481,
+          "validation_loss": 0.9073286071489894,
+          "train_accuracy": 0.7864782651359042,
+          "validation_accuracy": 0.7511773940345369,
+          "validation_macro_f1": 0.7135985942823801,
+          "seconds": 15.931710099990596,
+          "gpu_peak_allocated_bytes": 333519872,
+          "microbatch": 48,
+          "tensor_layout": "channels-last"
+        }
+      ],
+      "best": {
+        "epoch": 3,
+        "train_loss": 0.746161738528481,
+        "validation_loss": 0.9073286071489894,
+        "train_accuracy": 0.7864782651359042,
+        "validation_accuracy": 0.7511773940345369,
+        "validation_macro_f1": 0.7135985942823801,
+        "seconds": 15.931710099990596,
+        "gpu_peak_allocated_bytes": 333519872,
+        "microbatch": 48,
+        "tensor_layout": "channels-last"
+      },
+      "checkpoint": "checkpoints/vgg/full/vgg_lr/epoch-003.pt",
+      "training_seconds": 47.531192599984934,
+      "parameters": 14768040,
+      "trainable": {
+        "features.28.weight": 2359296,
+        "features.28.bias": 512,
+        "classifier.1.weight": 53248,
+        "classifier.1.bias": 104
+      }
+    },
+    "resnet": {
+      "experiment": {
+        "id": "resnet_lr",
+        "architecture": "resnet",
+        "pretrained": true,
+        "augmentation": true,
+        "stage": "finetune",
+        "learning_rate": 0.0003,
+        "batch_size": 48,
+        "weight_decay": 0.0001,
+        "dropout": 0.25,
+        "epochs": 3,
+        "image_size": 160,
+        "seed": 104,
+        "optimizer": "AdamW",
+        "parent": "resnet_frozen"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 0.6776250375637818,
+          "validation_loss": 0.7580940569962961,
+          "train_accuracy": 0.8265135904229222,
+          "validation_accuracy": 0.8002354788069074,
+          "validation_macro_f1": 0.7480605613925966,
+          "seconds": 21.30827130000398,
+          "gpu_peak_allocated_bytes": 296452608,
+          "microbatch": 48,
+          "tensor_layout": "channels-last"
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.39025813025892947,
+          "validation_loss": 0.6701640034769918,
+          "train_accuracy": 0.896967912864292,
+          "validation_accuracy": 0.8190737833594977,
+          "validation_macro_f1": 0.7842293187550035,
+          "seconds": 21.253605800011428,
+          "gpu_peak_allocated_bytes": 296451072,
+          "microbatch": 48,
+          "tensor_layout": "channels-last"
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.25528382024427193,
+          "validation_loss": 0.6517227627980279,
+          "train_accuracy": 0.9334707094495143,
+          "validation_accuracy": 0.8237833594976453,
+          "validation_macro_f1": 0.7842763086695415,
+          "seconds": 21.15167819999624,
+          "gpu_peak_allocated_bytes": 296451072,
+          "microbatch": 48,
+          "tensor_layout": "channels-last"
+        }
+      ],
+      "best": {
+        "epoch": 3,
+        "train_loss": 0.25528382024427193,
+        "validation_loss": 0.6517227627980279,
+        "train_accuracy": 0.9334707094495143,
+        "validation_accuracy": 0.8237833594976453,
+        "validation_macro_f1": 0.7842763086695415,
+        "seconds": 21.15167819999624,
+        "gpu_peak_allocated_bytes": 296451072,
+        "microbatch": 48,
+        "tensor_layout": "channels-last"
+      },
+      "checkpoint": "checkpoints/resnet/full/resnet_lr/epoch-003.pt",
+      "training_seconds": 63.71355530001165,
+      "parameters": 23721128,
+      "trainable": {
+        "layer4.2.conv1.weight": 1048576,
+        "layer4.2.bn1.weight": 512,
+        "layer4.2.bn1.bias": 512,
+        "layer4.2.conv2.weight": 2359296,
+        "layer4.2.bn2.weight": 512,
+        "layer4.2.bn2.bias": 512,
+        "layer4.2.conv3.weight": 1048576,
+        "layer4.2.bn3.weight": 2048,
+        "layer4.2.bn3.bias": 2048,
+        "fc.1.weight": 212992,
+        "fc.1.bias": 104
+      }
+    },
+    "googlenet": {
+      "experiment": {
+        "id": "googlenet_lr",
+        "architecture": "googlenet",
+        "pretrained": true,
+        "augmentation": true,
+        "stage": "finetune",
+        "learning_rate": 0.0003,
+        "batch_size": 64,
+        "weight_decay": 0.0001,
+        "dropout": 0.25,
+        "epochs": 3,
+        "image_size": 160,
+        "seed": 104,
+        "optimizer": "AdamW",
+        "parent": "googlenet_frozen"
+      },
+      "epochs": [
+        {
+          "epoch": 1,
+          "train_loss": 1.066915277573349,
+          "validation_loss": 1.0631854717548077,
+          "train_accuracy": 0.730055931704445,
+          "validation_accuracy": 0.7189952904238619,
+          "validation_macro_f1": 0.660318049100079,
+          "seconds": 8.866419199999655,
+          "gpu_peak_allocated_bytes": 222089728,
+          "microbatch": 64,
+          "tensor_layout": "NCHW"
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.7938084730092729,
+          "validation_loss": 0.9686538001618917,
+          "train_accuracy": 0.805318418212148,
+          "validation_accuracy": 0.7394034536891679,
+          "validation_macro_f1": 0.6984612760664545,
+          "seconds": 8.839501400012523,
+          "gpu_peak_allocated_bytes": 222089728,
+          "microbatch": 64,
+          "tensor_layout": "NCHW"
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.6675119475824257,
+          "validation_loss": 0.8967921378286892,
+          "train_accuracy": 0.8333823962319694,
+          "validation_accuracy": 0.7551020408163265,
+          "validation_macro_f1": 0.7079132643539995,
+          "seconds": 8.835389400002896,
+          "gpu_peak_allocated_bytes": 222089728,
+          "microbatch": 64,
+          "tensor_layout": "NCHW"
+        }
+      ],
+      "best": {
+        "epoch": 3,
+        "train_loss": 0.6675119475824257,
+        "validation_loss": 0.8967921378286892,
+        "train_accuracy": 0.8333823962319694,
+        "validation_accuracy": 0.7551020408163265,
+        "validation_macro_f1": 0.7079132643539995,
+        "seconds": 8.835389400002896,
+        "gpu_peak_allocated_bytes": 222089728,
+        "microbatch": 64,
+        "tensor_layout": "NCHW"
+      },
+      "checkpoint": "checkpoints/googlenet/full/googlenet_lr/epoch-003.pt",
+      "training_seconds": 26.541310000015073,
+      "parameters": 5706504,
+      "trainable": {
+        "inception5b.branch1.conv.weight": 319488,
+        "inception5b.branch1.bn.weight": 384,
+        "inception5b.branch1.bn.bias": 384,
+        "inception5b.branch2.0.conv.weight": 159744,
+        "inception5b.branch2.0.bn.weight": 192,
+        "inception5b.branch2.0.bn.bias": 192,
+        "inception5b.branch2.1.conv.weight": 663552,
+        "inception5b.branch2.1.bn.weight": 384,
+        "inception5b.branch2.1.bn.bias": 384,
+        "inception5b.branch3.0.conv.weight": 39936,
+        "inception5b.branch3.0.bn.weight": 48,
+        "inception5b.branch3.0.bn.bias": 48,
+        "inception5b.branch3.1.conv.weight": 55296,
+        "inception5b.branch3.1.bn.weight": 128,
+        "inception5b.branch3.1.bn.bias": 128,
+        "inception5b.branch4.1.conv.weight": 106496,
+        "inception5b.branch4.1.bn.weight": 128,
+        "inception5b.branch4.1.bn.bias": 128,
+        "fc.1.weight": 106496,
+        "fc.1.bias": 104
+      }
+    }
+  },
+  "cnn_sha256": {
+    "custom_cnn": "c51b5d6964a9497b7353a9ac50655aa31ad6fcb2ef08e675e382b9f2c75ebfe3",
+    "vgg": "c0657aea668ac65d4d20a24ef8f5e3dba7f186e4160bcf5596dd98d1df0f1d9a",
+    "resnet": "9f74aa54b38fa54963b84e732154a95468a5fc369d9b335664e5ce7d25115ff6",
+    "googlenet": "22e711bef26554f50f09597baa2ba17990ccc8b9d894f8505fabccfa792a375b"
+  },
+  "imagenet_base_sha256": {
+    "vgg": "91189b86a2ed572d1005a6f1921b09ae1e37ce7bb89628ced402730e920095c1",
+    "resnet": "287b73fb6e2b7a694d31d1b4c87f7fdd8808f9d47baa7cbd8fdc1af81fe74b19",
+    "googlenet": "a1204581b2ab1e474e9933b78fe377d223005c1d7b10d63d50543369588a095f"
+  },
+  "ensemble": {
+    "model_order": [
+      "custom_cnn",
+      "vgg",
+      "resnet",
+      "googlenet"
+    ],
+    "weights": [
+      0.06096981034621116,
+      0.30378738686593265,
+      0.333875728316387,
+      0.3013670744714691
+    ],
+    "chosen_method": "weighted_soft",
+    "metrics": {
+      "hard": {
+        "accuracy": 0.8308477237048666,
+        "macro_f1": 0.8027442333717695,
+        "macro_precision": 0.8656695456246765,
+        "macro_recall": 0.7732727809583081,
+        "weighted_f1": 0.8258650276834513,
+        "invalid_rate": 0.0,
+        "images": 2548
+      },
+      "soft": {
+        "accuracy": 0.8394819466248038,
+        "macro_f1": 0.8079931161585854,
+        "macro_precision": 0.8644387663504193,
+        "macro_recall": 0.782266177361471,
+        "weighted_f1": 0.8336429977547181,
+        "invalid_rate": 0.0,
+        "images": 2548
+      },
+      "weighted_soft": {
+        "accuracy": 0.8457613814756672,
+        "macro_f1": 0.8138169043944501,
+        "macro_precision": 0.8632705360242446,
+        "macro_recall": 0.79182888394059,
+        "weighted_f1": 0.8404868877276473,
+        "invalid_rate": 0.0,
+        "images": 2548
+      }
+    },
+    "cnn_checkpoints": {
+      "custom_cnn": "checkpoints/custom_cnn/full/custom_noaug/epoch-004.pt",
+      "vgg": "checkpoints/vgg/full/vgg_lr/epoch-003.pt",
+      "resnet": "checkpoints/resnet/full/resnet_lr/epoch-003.pt",
+      "googlenet": "checkpoints/googlenet/full/googlenet_lr/epoch-003.pt"
+    }
+  },
+  "qwen": {
+    "prompt": "B",
+    "revision": "85ba0d3634ea7ffa04c0d5d39d7830c94a69c5c63fdb5e4bf1af6251440aae96",
+    "backend": "llama_cpp",
+    "validation": {
+      "A": {
+        "accuracy": 0.217425431711146,
+        "macro_f1": 0.19637763143681294,
+        "macro_precision": 0.31674573522454147,
+        "macro_recall": 0.1600318020308691,
+        "weighted_f1": 0.2697192960398318,
+        "invalid_rate": 0.7472527472527473,
+        "images": 2548,
+        "inference_ms": 439.66324101250007,
+        "gpu_memory_bytes": 3553624064,
+        "gpu_memory_measurement": "NVIDIA device VRAM difference before loading and after warm-up",
+        "model_bytes": 3200614720,
+        "model_id": "qwen2.5vl:3b",
+        "revision": "85ba0d3634ea7ffa04c0d5d39d7830c94a69c5c63fdb5e4bf1af6251440aae96",
+        "prompt": "A"
+      },
+      "B": {
+        "accuracy": 0.2990580847723705,
+        "macro_f1": 0.24505143858952808,
+        "macro_precision": 0.38193907764600454,
+        "macro_recall": 0.2659047212977184,
+        "weighted_f1": 0.31330306118738044,
+        "invalid_rate": 0.07849293563579278,
+        "images": 2548,
+        "inference_ms": 436.75526644441345,
+        "gpu_memory_bytes": 3578789888,
+        "gpu_memory_measurement": "NVIDIA device VRAM difference before loading and after warm-up",
+        "model_bytes": 3200614720,
+        "model_id": "qwen2.5vl:3b",
+        "revision": "85ba0d3634ea7ffa04c0d5d39d7830c94a69c5c63fdb5e4bf1af6251440aae96",
+        "prompt": "B"
+      }
+    },
+    "runtime": {
+      "backend": "llama_cpp",
+      "model_id": "qwen2.5vl:3b",
+      "base_model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "revision": "85ba0d3634ea7ffa04c0d5d39d7830c94a69c5c63fdb5e4bf1af6251440aae96",
+      "model_blob_digest": "sha256:e9758e589d443f653821b7be9bb9092c1bf7434522b70ec6e83591b1320fdb4d",
+      "runtime_executable_sha256": "6780d64e4d56ff7c2a3b1d11d25c97f53567efc3a165c4d88545ad7190b0f209",
+      "weight_quantization": "Q4_K_M GGUF",
+      "processor_id": "Ollama bundled llama.cpp mtmd Qwen2.5-VL processor",
+      "processor": "Original RGB, lossless PNG, dynamic mtmd token budget",
+      "image_min_tokens": 196,
+      "image_max_tokens": 256,
+      "attention": "flash attention auto",
+      "context": 2048,
+      "device": "CUDA0",
+      "chat_template": "chatml",
+      "prompt_role": "system",
+      "generation": {
+        "temperature": 0,
+        "seed": 104,
+        "max_tokens": 16,
+        "cache_prompt": true
+      },
+      "model_bytes": 3200614720,
+      "parameters": null,
+      "gpu_memory_measurement": "NVIDIA device VRAM difference before loading and after warm-up"
+    }
+  }
+}

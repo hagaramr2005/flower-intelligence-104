@@ -1,0 +1,9 @@
+image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,model,path
+40022b5970e96e0afd12e7,0,pink primrose,103,wild rose,0.42206038786891154,False,81.5117999954964,ensemble,test/0/40022b5970e96e0afd12e7.png
+75a4181f8aa8e7693ed66a,0,pink primrose,68,windflower,0.31261393295538864,False,68.7134000036167,ensemble,test/0/75a4181f8aa8e7693ed66a.png
+9cbdc3b86a606f3729f4eb,0,pink primrose,67,iris,0.4492876185601604,False,89.99419999599922,ensemble,test/0/9cbdc3b86a606f3729f4eb.png
+ab563581164910f57d38c6,0,pink primrose,54,lilac hibiscus,0.35145537298049184,False,71.51330001215683,ensemble,test/0/ab563581164910f57d38c6.png
+aedd9ebf0559692e098ef1,0,pink primrose,4,wild geranium,0.36368003135536303,False,82.79799998854287,ensemble,test/0/aedd9ebf0559692e098ef1.png
+fed9694db4b105aee0a878,0,pink primrose,75,morning glory,0.25039661586829337,False,99.11789999023313,ensemble,test/0/fed9694db4b105aee0a878.png
+9cadfe16940a4e4d08d42c,1,hard-leaved pocket orchid,96,mallow,0.1877367898977873,False,97.3349999912898,ensemble,test/1/9cadfe16940a4e4d08d42c.png
+02338bd39baae7b875cb3f,10,snapdragon,2,canterbury bells,0.150614377078364,False,90.47519999876386,ensemble,test/10/02338bd39baae7b875cb3f.png

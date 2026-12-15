@@ -1,0 +1,31 @@
+{
+  "backend": "llama_cpp",
+  "model_id": "qwen2.5vl:3b",
+  "base_model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "revision": "85ba0d3634ea7ffa04c0d5d39d7830c94a69c5c63fdb5e4bf1af6251440aae96",
+  "model_blob_digest": "sha256:e9758e589d443f653821b7be9bb9092c1bf7434522b70ec6e83591b1320fdb4d",
+  "runtime_executable_sha256": "6780d64e4d56ff7c2a3b1d11d25c97f53567efc3a165c4d88545ad7190b0f209",
+  "weight_quantization": "Q4_K_M GGUF",
+  "processor_id": "Ollama bundled llama.cpp mtmd Qwen2.5-VL processor",
+  "processor": "Original RGB, lossless PNG, dynamic mtmd token budget",
+  "image_min_tokens": 196,
+  "image_max_tokens": 256,
+  "attention": "flash attention auto",
+  "context": 2048,
+  "device": "CUDA0",
+  "chat_template": "chatml",
+  "prompt_role": "system",
+  "generation": {
+    "temperature": 0,
+    "seed": 104,
+    "max_tokens": 16,
+    "cache_prompt": true
+  },
+  "model_bytes": 3200614720,
+  "parameters": null,
+  "gpu_memory_measurement": "NVIDIA device VRAM difference before loading and after warm-up",
+  "prompt": "A",
+  "prompt_text": "Identify the flower species visible in this image. Return only its class name.",
+  "requested_batch": 1,
+  "manifest": "fe856ec27aa09b8b05d806076accc008a76c144194aad91be179ffac662caa7d"
+}

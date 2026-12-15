@@ -1,0 +1,50 @@
+{
+  "model_order": [
+    "custom_cnn",
+    "vgg",
+    "resnet",
+    "googlenet"
+  ],
+  "weights": [
+    0.06096981034621116,
+    0.30378738686593265,
+    0.333875728316387,
+    0.3013670744714691
+  ],
+  "chosen_method": "weighted_soft",
+  "metrics": {
+    "hard": {
+      "accuracy": 0.8308477237048666,
+      "macro_f1": 0.8027442333717695,
+      "macro_precision": 0.8656695456246765,
+      "macro_recall": 0.7732727809583081,
+      "weighted_f1": 0.8258650276834513,
+      "invalid_rate": 0.0,
+      "images": 2548
+    },
+    "soft": {
+      "accuracy": 0.8394819466248038,
+      "macro_f1": 0.8079931161585854,
+      "macro_precision": 0.8644387663504193,
+      "macro_recall": 0.782266177361471,
+      "weighted_f1": 0.8336429977547181,
+      "invalid_rate": 0.0,
+      "images": 2548
+    },
+    "weighted_soft": {
+      "accuracy": 0.8457613814756672,
+      "macro_f1": 0.8138169043944501,
+      "macro_precision": 0.8632705360242446,
+      "macro_recall": 0.79182888394059,
+      "weighted_f1": 0.8404868877276473,
+      "invalid_rate": 0.0,
+      "images": 2548
+    }
+  },
+  "cnn_checkpoints": {
+    "custom_cnn": "checkpoints/custom_cnn/full/custom_noaug/epoch-004.pt",
+    "vgg": "checkpoints/vgg/full/vgg_lr/epoch-003.pt",
+    "resnet": "checkpoints/resnet/full/resnet_lr/epoch-003.pt",
+    "googlenet": "checkpoints/googlenet/full/googlenet_lr/epoch-003.pt"
+  }
+}

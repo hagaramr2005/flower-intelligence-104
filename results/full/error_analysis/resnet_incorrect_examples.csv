@@ -1,0 +1,9 @@
+image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,model,path
+109c89adfc64b1cde827be,0,pink primrose,4,wild geranium,0.8737263083457947,False,33.119299994723406,resnet,test/0/109c89adfc64b1cde827be.png
+1a5fceb2aac6ac91f9ee22,0,pink primrose,103,wild rose,0.723527729511261,False,24.06360000168206,resnet,test/0/1a5fceb2aac6ac91f9ee22.png
+6813bbede6287aa0cca2f5,0,pink primrose,68,windflower,0.4265104830265045,False,27.55770000658231,resnet,test/0/6813bbede6287aa0cca2f5.png
+ab563581164910f57d38c6,0,pink primrose,54,lilac hibiscus,0.5262143015861511,False,25.79380000679521,resnet,test/0/ab563581164910f57d38c6.png
+c75be763d49cd787d79900,0,pink primrose,67,iris,0.6910914182662964,False,24.19960000406718,resnet,test/0/c75be763d49cd787d79900.png
+e4121c08d1504201f8abe7,0,pink primrose,74,thorn apple,0.5523852705955505,False,38.016499995137565,resnet,test/0/e4121c08d1504201f8abe7.png
+fed9694db4b105aee0a878,0,pink primrose,21,pincushion flower,0.20351439714431763,False,37.711099997977726,resnet,test/0/fed9694db4b105aee0a878.png
+9a72e436f13e80c4eab19a,1,hard-leaved pocket orchid,41,daffodil,0.263168603181839,False,28.960299998288974,resnet,test/1/9a72e436f13e80c4eab19a.png

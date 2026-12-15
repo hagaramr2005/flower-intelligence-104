@@ -1,0 +1,84 @@
+{
+  "experiment": {
+    "id": "resnet_wd",
+    "architecture": "resnet",
+    "pretrained": true,
+    "augmentation": true,
+    "stage": "finetune",
+    "learning_rate": 0.0001,
+    "batch_size": 48,
+    "weight_decay": 0.01,
+    "dropout": 0.25,
+    "epochs": 3,
+    "image_size": 160,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": "resnet_frozen"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7485070313266607,
+      "validation_loss": 0.8754158439217034,
+      "train_accuracy": 0.8169953880875283,
+      "validation_accuracy": 0.7727629513343799,
+      "validation_macro_f1": 0.7133551477117327,
+      "seconds": 18.36490519999643,
+      "gpu_peak_allocated_bytes": 296452608,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.528163493293715,
+      "validation_loss": 0.7847266084919545,
+      "train_accuracy": 0.8666470415072123,
+      "validation_accuracy": 0.7908163265306123,
+      "validation_macro_f1": 0.7475137860996788,
+      "seconds": 19.69817279999552,
+      "gpu_peak_allocated_bytes": 296451072,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.41107905412864293,
+      "validation_loss": 0.7269437541392759,
+      "train_accuracy": 0.8944166421352173,
+      "validation_accuracy": 0.8065149136577708,
+      "validation_macro_f1": 0.7683331875701298,
+      "seconds": 17.975115299996105,
+      "gpu_peak_allocated_bytes": 296451072,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    }
+  ],
+  "best": {
+    "epoch": 3,
+    "train_loss": 0.41107905412864293,
+    "validation_loss": 0.7269437541392759,
+    "train_accuracy": 0.8944166421352173,
+    "validation_accuracy": 0.8065149136577708,
+    "validation_macro_f1": 0.7683331875701298,
+    "seconds": 17.975115299996105,
+    "gpu_peak_allocated_bytes": 296451072,
+    "microbatch": 48,
+    "tensor_layout": "channels-last"
+  },
+  "checkpoint": "checkpoints/resnet/full/resnet_wd/epoch-003.pt",
+  "training_seconds": 56.03819329998805,
+  "parameters": 23721128,
+  "trainable": {
+    "layer4.2.conv1.weight": 1048576,
+    "layer4.2.bn1.weight": 512,
+    "layer4.2.bn1.bias": 512,
+    "layer4.2.conv2.weight": 2359296,
+    "layer4.2.bn2.weight": 512,
+    "layer4.2.bn2.bias": 512,
+    "layer4.2.conv3.weight": 1048576,
+    "layer4.2.bn3.weight": 2048,
+    "layer4.2.bn3.bias": 2048,
+    "fc.1.weight": 212992,
+    "fc.1.bias": 104
+  }
+}
