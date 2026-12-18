@@ -13,7 +13,9 @@
     "image_size": 128,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": null
+    "parent": null,
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "custom_aug",
@@ -29,7 +31,9 @@
     "image_size": 128,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": null
+    "parent": null,
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "custom_lr",
@@ -45,7 +49,9 @@
     "image_size": 128,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": null
+    "parent": null,
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "custom_wd",
@@ -61,7 +67,45 @@
     "image_size": 128,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": null
+    "parent": null,
+    "schedule": "constant",
+    "label_smoothing": 0.0
+  },
+  {
+    "id": "custom_long",
+    "architecture": "custom_cnn",
+    "pretrained": false,
+    "augmentation": true,
+    "stage": "scratch",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 30,
+    "image_size": 128,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": null,
+    "schedule": "cosine",
+    "label_smoothing": 0.1
+  },
+  {
+    "id": "custom_long_noaug",
+    "architecture": "custom_cnn",
+    "pretrained": false,
+    "augmentation": false,
+    "stage": "scratch",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 30,
+    "image_size": 128,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": null,
+    "schedule": "cosine",
+    "label_smoothing": 0.1
   },
   {
     "id": "vgg_frozen",
@@ -77,7 +121,9 @@
     "image_size": 128,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": null
+    "parent": null,
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "vgg_fine",
@@ -93,7 +139,9 @@
     "image_size": 128,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "vgg_frozen"
+    "parent": "vgg_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "vgg_lr",
@@ -109,7 +157,9 @@
     "image_size": 128,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "vgg_frozen"
+    "parent": "vgg_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "vgg_wd",
@@ -125,7 +175,27 @@
     "image_size": 128,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "vgg_frozen"
+    "parent": "vgg_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
+  },
+  {
+    "id": "vgg_deep",
+    "architecture": "vgg",
+    "pretrained": true,
+    "augmentation": true,
+    "stage": "deep",
+    "learning_rate": 0.0003,
+    "batch_size": 48,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 8,
+    "image_size": 160,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": "vgg_frozen",
+    "schedule": "cosine",
+    "label_smoothing": 0.1
   },
   {
     "id": "resnet_frozen",
@@ -141,7 +211,9 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": null
+    "parent": null,
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "resnet_fine",
@@ -157,7 +229,9 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "resnet_frozen"
+    "parent": "resnet_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "resnet_lr",
@@ -173,7 +247,9 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "resnet_frozen"
+    "parent": "resnet_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "resnet_wd",
@@ -189,7 +265,27 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "resnet_frozen"
+    "parent": "resnet_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
+  },
+  {
+    "id": "resnet_deep",
+    "architecture": "resnet",
+    "pretrained": true,
+    "augmentation": true,
+    "stage": "deep",
+    "learning_rate": 0.0003,
+    "batch_size": 48,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 8,
+    "image_size": 160,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": "resnet_frozen",
+    "schedule": "cosine",
+    "label_smoothing": 0.1
   },
   {
     "id": "googlenet_frozen",
@@ -205,7 +301,9 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": null
+    "parent": null,
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "googlenet_fine",
@@ -221,7 +319,9 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "googlenet_frozen"
+    "parent": "googlenet_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "googlenet_lr",
@@ -237,7 +337,9 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "googlenet_frozen"
+    "parent": "googlenet_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   {
     "id": "googlenet_wd",
@@ -253,6 +355,26 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "googlenet_frozen"
+    "parent": "googlenet_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
+  },
+  {
+    "id": "googlenet_deep",
+    "architecture": "googlenet",
+    "pretrained": true,
+    "augmentation": true,
+    "stage": "deep",
+    "learning_rate": 0.0003,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 8,
+    "image_size": 160,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": "googlenet_frozen",
+    "schedule": "cosine",
+    "label_smoothing": 0.1
   }
 ]

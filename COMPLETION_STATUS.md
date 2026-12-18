@@ -14,8 +14,8 @@ The evidence satisfies the technical submission checks.
 
 ## Experiments and evidence
 
-- 16 of 16 CNN runs have every epoch checkpoint.
-- Finished CNN runs — custom_noaug, custom_aug, custom_lr, custom_wd, vgg_frozen, vgg_fine, vgg_lr, vgg_wd, resnet_frozen, resnet_fine, resnet_lr, resnet_wd, googlenet_frozen, googlenet_fine, googlenet_lr, googlenet_wd
+- 21 of 21 CNN runs have every epoch checkpoint.
+- Finished CNN runs — custom_noaug, custom_aug, custom_lr, custom_wd, custom_long, custom_long_noaug, vgg_frozen, vgg_fine, vgg_lr, vgg_wd, vgg_deep, resnet_frozen, resnet_fine, resnet_lr, resnet_wd, resnet_deep, googlenet_frozen, googlenet_fine, googlenet_lr, googlenet_wd, googlenet_deep
 - Unfinished CNN runs — None
 - Validation prompt comparisons completed.
 - Ensemble method comparison completed.
@@ -23,7 +23,7 @@ The evidence satisfies the technical submission checks.
 - Executed submission notebooks verified.
 - Final PDF and DOCX recorded.
 
-The smoke profile recorded 16 of 16 CNN runs with epoch checkpoints and 6 benchmarked systems.
+The smoke profile recorded 0 of 21 CNN runs with epoch checkpoints and 0 benchmarked systems.
 
 ## Automated tests
 

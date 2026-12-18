@@ -92,15 +92,19 @@ def history_figures(profile, folder):
     for metric in ("loss", "accuracy"):
         fig, axes = plt.subplots(2, 2, figsize=(13, 8), layout="constrained")
         for axis, arch in zip(axes.flat, ARCHITECTURES, strict=True):
-            for i, run in enumerate(r for r in runs if r.architecture == arch and r.id in histories):
+            members = [r for r in runs if r.architecture == arch and r.id in histories]
+            for i, run in enumerate(members):
                 values = histories[run.id]["epochs"]
                 epochs = [row["epoch"] for row in values]
                 train, val = ([row[f"{split}_{metric}"] for row in values] for split in ("train", "validation"))
-                axis.plot(epochs, train, "--", marker=".", color=COLORS[i], alpha=0.55)
-                axis.plot(epochs, val, "-", marker="o", color=COLORS[i], label=run.id)
+                axis.plot(epochs, train, "--", marker=".", color=COLORS[i % len(COLORS)], alpha=0.55)
+                axis.plot(epochs, val, "-", marker="o", color=COLORS[i % len(COLORS)], label=run.id)
             axis.set_title(DISPLAY[arch], loc="left")
             axis.set_xlabel("Epoch within stage")
-            axis.set_xticks(range(1, max(run.epochs for run in runs) + 1))
+            longest = max((r.epochs for r in members), default=1)
+            step = 1 if longest <= 10 else 2
+            axis.set_xticks(range(step if step > 1 else 1, longest + 1, step))
+            axis.set_xlim(0.5, longest + 0.5)
             if metric == "accuracy":
                 axis.yaxis.set_major_formatter(PercentFormatter(1))
             axis.grid(alpha=0.2)
@@ -114,11 +118,12 @@ def history_figures(profile, folder):
         if rows:
             bar(rows, title, "Best validation macro F1", folder / path, percentage=True)
 
-    comparable("Custom CNN controlled augmentation comparison", "augmentation_comparison.png", ["custom_noaug", "custom_aug"])
+    comparable("Custom CNN controlled augmentation comparison", "augmentation_comparison.png",
+               ["custom_noaug", "custom_aug", "custom_long_noaug", "custom_long"])
     comparable("Frozen heads and fine-tuning from the same selected heads", "transfer_learning_comparison.png",
-               [run.id for run in runs if run.stage != "scratch" and run.id.endswith(("_frozen", "_fine"))])
-    comparable("Learning-rate and weight-decay ablations", "hyperparameter_comparison.png",
-               [run.id for run in runs if run.id.endswith(("_aug", "_fine", "_lr", "_wd"))])
+               [run.id for run in runs if run.stage != "scratch" and run.id.endswith(("_frozen", "_fine", "_deep"))])
+    comparable("Learning-rate, weight-decay and extended-schedule runs", "hyperparameter_comparison.png",
+               [run.id for run in runs if run.id.endswith(("_aug", "_fine", "_lr", "_wd", "_deep", "_long"))])
 
 
 def bar(rows, title, xlabel, path, percentage=False):

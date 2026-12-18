@@ -14,7 +14,9 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "googlenet_frozen"
+    "parent": "googlenet_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
   "best_epoch": 3,
   "last_epoch": 3

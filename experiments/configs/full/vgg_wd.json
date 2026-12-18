@@ -12,5 +12,7 @@
   "image_size": 128,
   "seed": 104,
   "optimizer": "AdamW",
-  "parent": "vgg_frozen"
+  "parent": "vgg_frozen",
+  "schedule": "constant",
+  "label_smoothing": 0.0
 }

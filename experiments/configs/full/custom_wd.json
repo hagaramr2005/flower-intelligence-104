@@ -12,5 +12,7 @@
   "image_size": 128,
   "seed": 104,
   "optimizer": "AdamW",
-  "parent": null
+  "parent": null,
+  "schedule": "constant",
+  "label_smoothing": 0.0
 }
