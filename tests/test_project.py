@@ -1,4 +1,4 @@
-from dataclasses import replace
+from dataclasses import replace, asdict
 from io import BytesIO
 from zipfile import ZipFile
 
@@ -12,11 +12,10 @@ from src.data.tensors import Preprocess, as_rgb
 from src.evaluation.benchmark import predict_cnn
 from src.evaluation.ensemble import combine
 from src.evaluation.metrics import confusion, scores
-from src.experiments.registry import ARCHITECTURES, registry
+from src.experiments.registry import LEGACY, ARCHITECTURES, registry
 from src.inference.qwen import parse_response, prompt_text
 from src.models.cnn import configure, create, training_mode
-from src.training.engine import atomic_save, pass_data
-
+from src.training.engine import atomic_save, pass_data, scheduled_rate
 
 def example(number, label, signature=None):
     return {"source_index": number, "image_id": str(number), "label": label,
@@ -221,3 +220,57 @@ def test_registry_ablation_controls_and_test_exclusion():
         baseline = runs[prefix + ("_aug" if arch == "custom_cnn" else "_fine")]
         assert replace(runs[prefix + "_lr"], id=baseline.id, learning_rate=baseline.learning_rate) == baseline
         assert replace(runs[prefix + "_wd"], id=baseline.id, weight_decay=baseline.weight_decay) == baseline
+
+@pytest.mark.parametrize("architecture,layers,head", [
+    ("vgg", ("features.24", "features.26", "features.28"), "classifier"),
+    ("resnet", ("layer4",), "fc"),
+    ("googlenet", ("inception5a", "inception5b"), "fc"),
+])
+def test_deep_stage_unfreezes_expected_layers(architecture, layers, head):
+    model = create(architecture, 0.25)
+    configure(model, architecture, "deep")
+    training_mode(model, architecture, "deep")
+    allowed = (head, *layers)
+    for name, param in model.named_parameters():
+        expected = any(name == prefix or name.startswith(prefix + ".") for prefix in allowed)
+        assert param.requires_grad == expected, name
+    for layer in layers:
+        assert model.get_submodule(layer).training
+
+
+def test_cosine_schedule_warms_up_then_decays():
+    run = replace(registry("smoke")[0], learning_rate=1.0, schedule="cosine")
+    assert scheduled_rate(run, 0.0) == pytest.approx(0.05)
+    assert scheduled_rate(run, 0.05) == pytest.approx(1.0)
+    assert scheduled_rate(run, 1.0) == pytest.approx(0.01)
+    decay = [scheduled_rate(run, p / 20) for p in range(1, 21)]
+    assert all(a >= b for a, b in zip(decay, decay[1:]))
+    constant = replace(run, schedule="constant", learning_rate=0.3)
+    assert scheduled_rate(constant, 0.7) == 0.3
+
+
+def test_registry_extended_runs_and_legacy_config():
+    runs = {run.id: run for run in registry("full")}
+    assert len(runs) == 21
+    assert replace(runs["custom_long_noaug"], id="custom_long", augmentation=True) == runs["custom_long"]
+    for arch in ("vgg", "resnet", "googlenet"):
+        deep = runs[f"{arch}_deep"]
+        assert deep.stage == "deep" and deep.parent == f"{arch}_frozen" and deep.label_smoothing == 0.1
+    # Checkpoints written before the schedule fields existed must still match their registry entry.
+    original = runs["vgg_fine"]
+    old_config = {key: value for key, value in asdict(original).items() if key not in LEGACY}
+    assert {**LEGACY, **old_config} == asdict(original)
+
+
+def test_pass_data_applies_schedule_and_smoothing():
+    torch.set_num_threads(2)
+    model = create("custom_cnn", 0)
+    optimizer = torch.optim.AdamW(model.parameters())
+    scaler = torch.amp.GradScaler("cuda", enabled=False)
+    images = torch.randint(0, 256, (4, 160, 160, 3), dtype=torch.uint8)
+    data = torch.utils.data.DataLoader(torch.utils.data.TensorDataset(images, torch.arange(4)), batch_size=2)
+    p = Preprocess("custom_cnn", 64, torch.device("cpu"))
+    result = pass_data(model, data, p, torch.device("cpu"), optimizer, scaler, augment=False,
+                       rate=lambda fraction: 0.123, smoothing=0.1)
+    assert optimizer.param_groups[0]["lr"] == pytest.approx(0.123)
+    assert np.isfinite(result["loss"])

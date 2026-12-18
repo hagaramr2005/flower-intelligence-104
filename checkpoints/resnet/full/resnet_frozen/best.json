@@ -1,12 +1,12 @@
 {
   "file": "epoch-003.pt",
   "epoch": 3,
-  "train_loss": 1.111818179030517,
-  "validation_loss": 1.0940852621848018,
-  "train_accuracy": 0.7531154940633893,
-  "validation_accuracy": 0.7515698587127159,
-  "validation_macro_f1": 0.6762241497178155,
-  "seconds": 16.693379100004677,
+  "train_loss": 1.111817316596752,
+  "validation_loss": 1.0940853580013736,
+  "train_accuracy": 0.7532136198606614,
+  "validation_accuracy": 0.7511773940345369,
+  "validation_macro_f1": 0.675893347420923,
+  "seconds": 17.92934250002145,
   "gpu_peak_allocated_bytes": 258720256,
   "microbatch": 48,
   "tensor_layout": "channels-last"

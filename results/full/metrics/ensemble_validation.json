@@ -6,45 +6,45 @@
     "googlenet"
   ],
   "weights": [
-    0.06096981034621116,
-    0.30378738686593265,
-    0.333875728316387,
-    0.3013670744714691
+    0.2041189214732062,
+    0.26836003938588254,
+    0.28241137153433393,
+    0.24510966760657726
   ],
   "chosen_method": "weighted_soft",
   "metrics": {
     "hard": {
-      "accuracy": 0.8308477237048666,
-      "macro_f1": 0.8027442333717695,
-      "macro_precision": 0.8656695456246765,
-      "macro_recall": 0.7732727809583081,
-      "weighted_f1": 0.8258650276834513,
+      "accuracy": 0.9010989010989011,
+      "macro_f1": 0.8835412950996772,
+      "macro_precision": 0.9078045628665945,
+      "macro_recall": 0.8712579114023122,
+      "weighted_f1": 0.8980595262610761,
       "invalid_rate": 0.0,
       "images": 2548
     },
     "soft": {
-      "accuracy": 0.8394819466248038,
-      "macro_f1": 0.8079931161585854,
-      "macro_precision": 0.8644387663504193,
-      "macro_recall": 0.782266177361471,
-      "weighted_f1": 0.8336429977547181,
+      "accuracy": 0.902668759811617,
+      "macro_f1": 0.8869687265988259,
+      "macro_precision": 0.9094430173447244,
+      "macro_recall": 0.8754783729579484,
+      "weighted_f1": 0.8997027093925384,
       "invalid_rate": 0.0,
       "images": 2548
     },
     "weighted_soft": {
-      "accuracy": 0.8457613814756672,
-      "macro_f1": 0.8138169043944501,
-      "macro_precision": 0.8632705360242446,
-      "macro_recall": 0.79182888394059,
-      "weighted_f1": 0.8404868877276473,
+      "accuracy": 0.9069858712715856,
+      "macro_f1": 0.8957906525537437,
+      "macro_precision": 0.9229806381407271,
+      "macro_recall": 0.8834842703786338,
+      "weighted_f1": 0.9045521465995516,
       "invalid_rate": 0.0,
       "images": 2548
     }
   },
   "cnn_checkpoints": {
-    "custom_cnn": "checkpoints/custom_cnn/full/custom_noaug/epoch-004.pt",
-    "vgg": "checkpoints/vgg/full/vgg_lr/epoch-003.pt",
-    "resnet": "checkpoints/resnet/full/resnet_lr/epoch-003.pt",
-    "googlenet": "checkpoints/googlenet/full/googlenet_lr/epoch-003.pt"
+    "custom_cnn": "checkpoints/custom_cnn/full/custom_long_noaug/epoch-028.pt",
+    "vgg": "checkpoints/vgg/full/vgg_deep/epoch-006.pt",
+    "resnet": "checkpoints/resnet/full/resnet_deep/epoch-008.pt",
+    "googlenet": "checkpoints/googlenet/full/googlenet_deep/epoch-008.pt"
   }
 }

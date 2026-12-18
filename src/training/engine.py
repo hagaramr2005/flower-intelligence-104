@@ -1,4 +1,5 @@
 import gc
+import math
 import os
 import platform
 import random
@@ -15,7 +16,7 @@ from torch.utils.data import DataLoader
 
 from src.data.tensors import FlowerDataset, Preprocess
 from src.evaluation.metrics import scores
-from src.experiments.registry import checkpoint_dir, log_dir, save_registry
+from src.experiments.registry import LEGACY, checkpoint_dir, log_dir, save_registry
 from src.models.cnn import make_with_base, configure, matches, prefixes, tensor_layout, training_mode
 from src.utils.io import ROOT, fingerprint, read_json, write_json
 
@@ -79,9 +80,21 @@ def from_checkpoint(run, path, device):
     return model.to(device=device, memory_format=tensor_layout(run.architecture)).eval(), snapshot
 
 
-def pass_data(model, loader, preprocessor, device, optimizer=None, scaler=None, augment=False, accumulation=1):
-    loss_fn = nn.CrossEntropyLoss()
+def scheduled_rate(run, progress):
+    """Learning rate at `progress` (0..1) of the whole run. Stateless, so resuming needs no scheduler state."""
+    if run.schedule != "cosine":
+        return run.learning_rate
+    warmup = 0.05
+    if progress < warmup:
+        return run.learning_rate * max(progress / warmup, 0.05)
+    cosine = 0.5 * (1 + math.cos(math.pi * min(1.0, (progress - warmup) / (1 - warmup))))
+    return run.learning_rate * (0.01 + 0.99 * cosine)
+
+
+def pass_data(model, loader, preprocessor, device, optimizer=None, scaler=None, augment=False, accumulation=1,
+              rate=None, smoothing=0.0):
     is_training = optimizer is not None
+    loss_fn = nn.CrossEntropyLoss(label_smoothing=smoothing if is_training else 0.0)
     losses = []
     actual, predicted = [], []
     if is_training:
@@ -97,10 +110,14 @@ def pass_data(model, loader, preprocessor, device, optimizer=None, scaler=None, 
             samples_in_update = min(accumulation * loader.batch_size, len(loader.dataset) - first_sample)
             scaler.scale(loss * (len(labels) / samples_in_update)).backward()
             if (index + 1) % accumulation == 0 or index + 1 == len(loader):
+                if rate is not None:
+                    for group in optimizer.param_groups:
+                        group["lr"] = rate((index + 1) / len(loader))
                 scaler.step(optimizer)
                 scaler.update()
                 optimizer.zero_grad(set_to_none=True)
-        losses.append(loss.detach() * len(labels))
+        # Logged loss is always plain cross-entropy so curves stay comparable across smoothing settings.
+        losses.append(nn.functional.cross_entropy(logits.detach().float(), labels, reduction="sum"))
         actual.append(labels.detach())
         predicted.append(logits.detach().argmax(1))
     measured, _ = scores(torch.cat(actual).cpu().numpy(), torch.cat(predicted).cpu().numpy())
@@ -117,7 +134,8 @@ def train_one(run, profile, datasets, device):
     dataset_fingerprints = {split: fingerprint(ROOT / "data" / "manifests" / f"{split}_manifest.csv")
                             for split in ("train", "validation")}
     snapshot = torch.load(files[-1], map_location="cpu", weights_only=False) if files else None
-    if snapshot and (snapshot["config"] != asdict(run) or snapshot["dataset"] != dataset_fingerprints):
+    # Checkpoints written before the schedule fields existed lack them; fill in their legacy defaults.
+    if snapshot and ({**LEGACY, **snapshot["config"]} != asdict(run) or snapshot["dataset"] != dataset_fingerprints):
         raise ValueError(f"{run.id} checkpoint registry or dataset changed")
     if snapshot and snapshot["epoch"] == run.epochs:
         publish_state(run, profile, snapshot, folder, history_path, logger)
@@ -153,10 +171,13 @@ def train_one(run, profile, datasets, device):
         if device.type == "cuda":
             torch.cuda.reset_peak_memory_stats(device)
         training_mode(model, run.architecture, run.stage)
+        rate = None if run.schedule == "constant" else (
+            lambda fraction, epoch=epoch: scheduled_rate(run, (epoch - 1 + fraction) / run.epochs))
         try:
             train_loader = make_loader(datasets["train"], batch_size, run.seed + epoch, True, device.type == "cuda")
             train = pass_data(model, train_loader, processor, device, optimizer, scaler, run.augmentation,
-                              accumulation=max(1, run.batch_size // batch_size))
+                              accumulation=max(1, run.batch_size // batch_size),
+                              rate=rate, smoothing=run.label_smoothing)
             model.eval()
             with torch.inference_mode():
                 val_loader = make_loader(datasets["validation"], batch_size, run.seed, False, device.type == "cuda")

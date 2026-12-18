@@ -14,8 +14,10 @@
     "image_size": 160,
     "seed": 104,
     "optimizer": "AdamW",
-    "parent": "resnet_frozen"
+    "parent": "resnet_frozen",
+    "schedule": "constant",
+    "label_smoothing": 0.0
   },
-  "best_epoch": 3,
+  "best_epoch": 2,
   "last_epoch": 3
 }

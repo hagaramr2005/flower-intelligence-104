@@ -1,12 +1,12 @@
 {
   "file": "epoch-003.pt",
   "epoch": 3,
-  "train_loss": 1.9548433513639485,
-  "validation_loss": 1.7179263607486264,
+  "train_loss": 1.9548387517172015,
+  "validation_loss": 1.717911604996566,
   "train_accuracy": 0.5314493180257089,
   "validation_accuracy": 0.5851648351648352,
   "validation_macro_f1": 0.4907443976476017,
-  "seconds": 16.132425100004184,
+  "seconds": 25.045664200006286,
   "gpu_peak_allocated_bytes": 314641408,
   "microbatch": 48,
   "tensor_layout": "channels-last"

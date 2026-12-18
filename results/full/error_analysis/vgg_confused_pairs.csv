@@ -1,16 +1,16 @@
 actual,predicted,count,fraction_of_actual_class
-wild geranium,wild rose,26,0.12682926829268293
-wild geranium,iris,12,0.05853658536585366
-wild rose,windflower,9,0.041666666666666664
-common tulip,rose,9,0.07894736842105263
-common dandelion,sunflower,9,0.054878048780487805
-carnation,rose,9,0.2903225806451613
-black-eyed susan,sunflower,8,0.2962962962962963
-windflower,wild rose,7,0.09210526315789473
-wild geranium,windflower,7,0.03414634146341464
-wild rose,wild geranium,6,0.027777777777777776
-camellia,rose,6,0.16216216216216217
-columbine,iris,6,0.18181818181818182
-rose,common tulip,6,0.04477611940298507
-poinsettia,rose,6,0.1875
-snapdragon,rose,6,0.15
+wild geranium,wild rose,7,0.03414634146341464
+wild rose,morning glory,5,0.023148148148148147
+columbine,iris,5,0.15151515151515152
+lotus,water lily,5,0.12195121951219512
+rose,wild rose,5,0.03731343283582089
+black-eyed susan,sunflower,5,0.18518518518518517
+wild geranium,iris,5,0.024390243902439025
+common tulip,rose,4,0.03508771929824561
+camellia,rose,4,0.10810810810810811
+rose,common tulip,4,0.029850746268656716
+windflower,wild geranium,4,0.05263157894736842
+sword lily,canna lily,4,0.2222222222222222
+yellow iris,iris,4,0.06060606060606061
+snapdragon,rose,4,0.1
+wild rose,wild geranium,3,0.013888888888888888

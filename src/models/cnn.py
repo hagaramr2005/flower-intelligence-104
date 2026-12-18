@@ -8,6 +8,9 @@ from src.utils.io import CLASSES, ROOT
 
 HEADS = {"vgg": ("classifier",), "resnet": ("fc",), "googlenet": ("fc",)}
 FINE = {"vgg": ("features.28",), "resnet": ("layer4.2",), "googlenet": ("inception5b",)}
+# Deeper fine-tuning: all of VGG block 5, the whole last ResNet stage, and both final Inception modules.
+DEEP = {"vgg": ("features.24", "features.26", "features.28"), "resnet": ("layer4",),
+        "googlenet": ("inception5a", "inception5b")}
 
 
 def tensor_layout(architecture):
@@ -70,7 +73,11 @@ def create(architecture, dropout, pretrained=False):
 
 
 def prefixes(architecture, stage):
-    return (*HEADS[architecture], *FINE[architecture]) if stage == "finetune" else HEADS[architecture]
+    if stage == "finetune":
+        return (*HEADS[architecture], *FINE[architecture])
+    if stage == "deep":
+        return (*HEADS[architecture], *DEEP[architecture])
+    return HEADS[architecture]
 
 
 def matches(name, names):

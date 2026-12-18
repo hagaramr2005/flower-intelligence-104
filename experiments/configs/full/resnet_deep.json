@@ -1,0 +1,18 @@
+{
+  "id": "resnet_deep",
+  "architecture": "resnet",
+  "pretrained": true,
+  "augmentation": true,
+  "stage": "deep",
+  "learning_rate": 0.0003,
+  "batch_size": 48,
+  "weight_decay": 0.0001,
+  "dropout": 0.25,
+  "epochs": 8,
+  "image_size": 160,
+  "seed": 104,
+  "optimizer": "AdamW",
+  "parent": "resnet_frozen",
+  "schedule": "cosine",
+  "label_smoothing": 0.1
+}

@@ -1,16 +1,16 @@
 actual,predicted,count,fraction_of_actual_class
-wild geranium,wild rose,90,0.43902439024390244
-pink primrose,wild rose,57,0.7215189873417721
-windflower,wild rose,44,0.5789473684210527
-common dandelion,buttercup,32,0.1951219512195122
-sunflower,yellow iris,31,0.23134328358208955
-spear thistle,wild rose,30,0.38961038961038963
-iris,wild rose,28,0.12280701754385964
-sunflower,buttercup,28,0.208955223880597
-wild geranium,iris,26,0.12682926829268293
-daisy,frangipani,24,0.1951219512195122
-morning glory,wild rose,21,0.23595505617977527
-daisy,rose,21,0.17073170731707318
-daffodil,yellow iris,19,0.6785714285714286
-camellia,rose,18,0.4864864864864865
-water lily,rose,16,0.32653061224489793
+wild rose,windflower,13,0.06018518518518518
+carnation,rose,12,0.3870967741935484
+wild rose,wild geranium,10,0.046296296296296294
+anthurium,rose,10,0.29411764705882354
+common dandelion,sunflower,10,0.06097560975609756
+common tulip,rose,8,0.07017543859649122
+camellia,rose,8,0.21621621621621623
+rose,common tulip,7,0.05223880597014925
+windflower,wild geranium,7,0.09210526315789473
+daisy,common dandelion,7,0.056910569105691054
+morning glory,wild rose,6,0.06741573033707865
+rose,common dandelion,6,0.04477611940298507
+azalea,poinsettia,6,0.15
+azalea,sweet william,6,0.15
+sunflower,common dandelion,6,0.04477611940298507

@@ -1,0 +1,143 @@
+{
+  "experiment": {
+    "id": "vgg_deep",
+    "architecture": "vgg",
+    "pretrained": true,
+    "augmentation": true,
+    "stage": "deep",
+    "learning_rate": 0.0003,
+    "batch_size": 48,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 8,
+    "image_size": 160,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": "vgg_frozen",
+    "schedule": "cosine",
+    "label_smoothing": 0.1
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "train_loss": 1.2649434856736337,
+      "validation_loss": 0.9901234194098313,
+      "train_accuracy": 0.6930625061328624,
+      "validation_accuracy": 0.7417582417582418,
+      "validation_macro_f1": 0.6298122126720389,
+      "seconds": 43.836146299989196,
+      "gpu_peak_allocated_bytes": 503987200,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.8562443654327347,
+      "validation_loss": 0.8259836912529435,
+      "train_accuracy": 0.8072809341575901,
+      "validation_accuracy": 0.804945054945055,
+      "validation_macro_f1": 0.7790319348217047,
+      "seconds": 44.81922679999843,
+      "gpu_peak_allocated_bytes": 503987200,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.6388625686880581,
+      "validation_loss": 0.7222056246627256,
+      "train_accuracy": 0.8743989794917084,
+      "validation_accuracy": 0.8324175824175825,
+      "validation_macro_f1": 0.8092027747251583,
+      "seconds": 42.55039930000203,
+      "gpu_peak_allocated_bytes": 503987200,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5088896797725935,
+      "validation_loss": 0.6392546792981014,
+      "train_accuracy": 0.9120792856441958,
+      "validation_accuracy": 0.847331240188383,
+      "validation_macro_f1": 0.8227001155956633,
+      "seconds": 42.26003850001143,
+      "gpu_peak_allocated_bytes": 503987200,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4028746258953979,
+      "validation_loss": 0.6388232651834772,
+      "train_accuracy": 0.9463251888921598,
+      "validation_accuracy": 0.8622448979591837,
+      "validation_macro_f1": 0.8351095561157014,
+      "seconds": 45.66670920001343,
+      "gpu_peak_allocated_bytes": 503987200,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.3214893866984349,
+      "validation_loss": 0.6418614649510646,
+      "train_accuracy": 0.9700716318320086,
+      "validation_accuracy": 0.8708791208791209,
+      "validation_macro_f1": 0.8526753383950416,
+      "seconds": 43.25968160000048,
+      "gpu_peak_allocated_bytes": 503987200,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.2875739153649666,
+      "validation_loss": 0.639493118837078,
+      "train_accuracy": 0.9806692179373957,
+      "validation_accuracy": 0.869309262166405,
+      "validation_macro_f1": 0.8483479402734958,
+      "seconds": 41.64840479998384,
+      "gpu_peak_allocated_bytes": 503987200,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.2701043372369002,
+      "validation_loss": 0.6524638081644918,
+      "train_accuracy": 0.9824354822882936,
+      "validation_accuracy": 0.8712715855572999,
+      "validation_macro_f1": 0.8520216990700583,
+      "seconds": 41.65895969999838,
+      "gpu_peak_allocated_bytes": 503987200,
+      "microbatch": 48,
+      "tensor_layout": "channels-last"
+    }
+  ],
+  "best": {
+    "epoch": 6,
+    "train_loss": 0.3214893866984349,
+    "validation_loss": 0.6418614649510646,
+    "train_accuracy": 0.9700716318320086,
+    "validation_accuracy": 0.8708791208791209,
+    "validation_macro_f1": 0.8526753383950416,
+    "seconds": 43.25968160000048,
+    "gpu_peak_allocated_bytes": 503987200,
+    "microbatch": 48,
+    "tensor_layout": "channels-last"
+  },
+  "checkpoint": "checkpoints/vgg/full/vgg_deep/epoch-006.pt",
+  "training_seconds": 345.6995661999972,
+  "parameters": 14768040,
+  "trainable": {
+    "features.24.weight": 2359296,
+    "features.24.bias": 512,
+    "features.26.weight": 2359296,
+    "features.26.bias": 512,
+    "features.28.weight": 2359296,
+    "features.28.bias": 512,
+    "classifier.1.weight": 53248,
+    "classifier.1.bias": 104
+  }
+}

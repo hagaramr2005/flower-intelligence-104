@@ -1,16 +1,16 @@
 actual,predicted,count,fraction_of_actual_class
-wild geranium,wild rose,10,0.04878048780487805
-pink primrose,wild geranium,8,0.10126582278481013
-morning glory,wild rose,6,0.06741573033707865
-rose,common tulip,6,0.04477611940298507
-windflower,wild geranium,6,0.07894736842105263
-wild pansy,wild geranium,6,0.2
-wild rose,wild geranium,5,0.023148148148148147
-mallow,wild geranium,5,0.1724137931034483
-camellia,rose,5,0.13513513513513514
-daisy,common dandelion,5,0.04065040650406504
-carnation,rose,5,0.16129032258064516
-wild rose,windflower,4,0.018518518518518517
-common tulip,magnolia,4,0.03508771929824561
-columbine,iris,4,0.12121212121212122
-hibiscus,petunia,4,0.10256410256410256
+windflower,wild geranium,5,0.06578947368421052
+black-eyed susan,sunflower,4,0.14814814814814814
+wild pansy,wild geranium,4,0.13333333333333333
+wild geranium,wild rose,4,0.01951219512195122
+wild rose,wild geranium,3,0.013888888888888888
+common tulip,magnolia,3,0.02631578947368421
+common tulip,rose,3,0.02631578947368421
+rose,wild rose,3,0.022388059701492536
+rose,camellia,3,0.022388059701492536
+japanese anemone,wild rose,3,0.375
+gaura,wild geranium,3,0.11538461538461539
+common dandelion,sunflower,3,0.018292682926829267
+wallflower,yellow iris,3,0.06
+balloon flower,wild geranium,3,0.11538461538461539
+wild rose,morning glory,2,0.009259259259259259

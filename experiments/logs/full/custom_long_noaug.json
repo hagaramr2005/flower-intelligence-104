@@ -1,0 +1,23 @@
+{
+  "status": "completed",
+  "config": {
+    "id": "custom_long_noaug",
+    "architecture": "custom_cnn",
+    "pretrained": false,
+    "augmentation": false,
+    "stage": "scratch",
+    "learning_rate": 0.001,
+    "batch_size": 64,
+    "weight_decay": 0.0001,
+    "dropout": 0.25,
+    "epochs": 30,
+    "image_size": 128,
+    "seed": 104,
+    "optimizer": "AdamW",
+    "parent": null,
+    "schedule": "cosine",
+    "label_smoothing": 0.1
+  },
+  "best_epoch": 28,
+  "last_epoch": 30
+}
