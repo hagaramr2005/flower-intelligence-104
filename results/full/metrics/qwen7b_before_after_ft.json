@@ -1,0 +1,30 @@
+[
+  {
+    "Stage": "Qwen2.5-VL-3B Zero-Shot (full val)",
+    "Accuracy": 0.2991,
+    "Macro F1": 0.2451,
+    "Invalid Rate": 0.0785,
+    "Avg ms": 437.0
+  },
+  {
+    "Stage": "Qwen2.5-VL-7B Zero-Shot Prompt A",
+    "Accuracy": 0.2692,
+    "Macro F1": 0.2484,
+    "Invalid Rate": 0.6442,
+    "Avg ms": 2183.0
+  },
+  {
+    "Stage": "Qwen2.5-VL-7B Zero-Shot Prompt B",
+    "Accuracy": 0.4038,
+    "Macro F1": 0.342,
+    "Invalid Rate": 0.0481,
+    "Avg ms": 2337.0
+  },
+  {
+    "Stage": "Qwen2.5-VL-7B QLoRA Fine-Tuned",
+    "Accuracy": 0.8654,
+    "Macro F1": 0.8237,
+    "Invalid Rate": 0.0,
+    "Avg ms": 1532.0
+  }
+]
