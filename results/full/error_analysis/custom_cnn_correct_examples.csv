@@ -1,9 +1,9 @@
 image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,model,path
-0290610b8152675579a541,0,pink primrose,0,pink primrose,0.9084999561309814,True,7.900299999164417,custom_cnn,test/0/0290610b8152675579a541.png
-0c63d86a725affa3e4fa73,1,hard-leaved pocket orchid,1,hard-leaved pocket orchid,0.8184982538223267,True,6.134600000223145,custom_cnn,test/1/0c63d86a725affa3e4fa73.png
-07c61f7084ef36132e751f,10,snapdragon,10,snapdragon,0.2741163671016693,True,4.836300009628758,custom_cnn,test/10/07c61f7084ef36132e751f.png
-33f6605fae2a49bab2f673,100,trumpet creeper,100,trumpet creeper,0.14170563220977783,True,5.3589000017382205,custom_cnn,test/100/33f6605fae2a49bab2f673.png
-213d02bbb763c3f194e2fe,101,blackberry lily,101,blackberry lily,0.36314547061920166,True,4.660200007492676,custom_cnn,test/101/213d02bbb763c3f194e2fe.png
-01d8a5e0095927376491a3,102,common tulip,102,common tulip,0.31123819947242737,True,5.026200000429526,custom_cnn,test/102/01d8a5e0095927376491a3.png
-00d6153dee7ea5b9394450,103,wild rose,103,wild rose,0.3003928065299988,True,6.852699996670708,custom_cnn,test/103/00d6153dee7ea5b9394450.png
-1da57d7b80c6d90bbdcb0f,11,colt's foot,11,colt's foot,0.613019585609436,True,5.580400000326335,custom_cnn,test/11/1da57d7b80c6d90bbdcb0f.png
+0290610b8152675579a541,0,pink primrose,0,pink primrose,0.9085020422935486,True,2.822800015565008,custom_cnn,test/0/0290610b8152675579a541.png
+0c63d86a725affa3e4fa73,1,hard-leaved pocket orchid,1,hard-leaved pocket orchid,0.8185113668441772,True,2.6224000030197203,custom_cnn,test/1/0c63d86a725affa3e4fa73.png
+07c61f7084ef36132e751f,10,snapdragon,10,snapdragon,0.2741079032421112,True,2.661700011231005,custom_cnn,test/10/07c61f7084ef36132e751f.png
+33f6605fae2a49bab2f673,100,trumpet creeper,100,trumpet creeper,0.14171987771987915,True,3.0655000009573996,custom_cnn,test/100/33f6605fae2a49bab2f673.png
+213d02bbb763c3f194e2fe,101,blackberry lily,101,blackberry lily,0.36311668157577515,True,2.9794000438414514,custom_cnn,test/101/213d02bbb763c3f194e2fe.png
+01d8a5e0095927376491a3,102,common tulip,102,common tulip,0.31105878949165344,True,2.839999971911311,custom_cnn,test/102/01d8a5e0095927376491a3.png
+00d6153dee7ea5b9394450,103,wild rose,103,wild rose,0.30017438530921936,True,2.766599995084107,custom_cnn,test/103/00d6153dee7ea5b9394450.png
+1da57d7b80c6d90bbdcb0f,11,colt's foot,11,colt's foot,0.61301589012146,True,2.7539999573491514,custom_cnn,test/11/1da57d7b80c6d90bbdcb0f.png

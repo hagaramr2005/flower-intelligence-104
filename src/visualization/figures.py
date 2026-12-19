@@ -121,9 +121,9 @@ def history_figures(profile, folder):
     comparable("Custom CNN controlled augmentation comparison", "augmentation_comparison.png",
                ["custom_noaug", "custom_aug", "custom_long_noaug", "custom_long"])
     comparable("Frozen heads and fine-tuning from the same selected heads", "transfer_learning_comparison.png",
-               [run.id for run in runs if run.stage != "scratch" and run.id.endswith(("_frozen", "_fine", "_deep"))])
+               [run.id for run in runs if run.stage != "scratch" and run.id.endswith(("_frozen", "_fine", "_deep", "_extended"))])
     comparable("Learning-rate, weight-decay and extended-schedule runs", "hyperparameter_comparison.png",
-               [run.id for run in runs if run.id.endswith(("_aug", "_fine", "_lr", "_wd", "_deep", "_long"))])
+               [run.id for run in runs if run.id.endswith(("_aug", "_fine", "_lr", "_wd", "_deep", "_extended", "_long"))])
 
 
 def bar(rows, title, xlabel, path, percentage=False):

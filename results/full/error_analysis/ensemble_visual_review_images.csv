@@ -1,5 +1,5 @@
 image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,model,path
-5c890ca0bc1dce3ebaf21b,62,black-eyed susan,53,sunflower,0.44010517575164204,False,54.59960000007413,ensemble,test/62/5c890ca0bc1dce3ebaf21b.png
-5d36047b7fbb5e2185d23e,62,black-eyed susan,53,sunflower,0.5002141125748845,False,55.469199985964224,ensemble,test/62/5d36047b7fbb5e2185d23e.png
-5f6f487a226194df8419d9,62,black-eyed susan,53,sunflower,0.412358701054739,False,56.415900005958974,ensemble,test/62/5f6f487a226194df8419d9.png
-7b5b055ac61e31ef09fa6e,62,black-eyed susan,53,sunflower,0.3067631428519327,False,57.31989999185316,ensemble,test/62/7b5b055ac61e31ef09fa6e.png
+5c890ca0bc1dce3ebaf21b,62,black-eyed susan,53,sunflower,0.4173871634035674,False,32.90900000138208,ensemble,test/62/5c890ca0bc1dce3ebaf21b.png
+5d36047b7fbb5e2185d23e,62,black-eyed susan,53,sunflower,0.4607795650432016,False,26.485599868465215,ensemble,test/62/5d36047b7fbb5e2185d23e.png
+5f6f487a226194df8419d9,62,black-eyed susan,53,sunflower,0.43035730847827713,False,32.06360008334741,ensemble,test/62/5f6f487a226194df8419d9.png
+7b5b055ac61e31ef09fa6e,62,black-eyed susan,53,sunflower,0.3323892700135561,False,26.409299985971302,ensemble,test/62/7b5b055ac61e31ef09fa6e.png

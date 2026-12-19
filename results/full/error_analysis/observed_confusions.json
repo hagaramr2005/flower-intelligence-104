@@ -38,7 +38,7 @@
       "above_median": {
         "classes": 52,
         "test_images": 3103,
-        "mean_class_recall": 0.6801680744588523
+        "mean_class_recall": 0.6806488436896215
       }
     }
   },
@@ -124,36 +124,36 @@
       "above_median": {
         "classes": 52,
         "test_images": 3103,
-        "mean_class_recall": 0.8743665628780126
+        "mean_class_recall": 0.8737838122952619
       }
     }
   },
   "googlenet": {
     "most_confused": [
       {
-        "actual": "wild geranium",
-        "predicted": "wild rose",
-        "count": 10
-      },
-      {
-        "actual": "pink primrose",
-        "predicted": "wild rose",
-        "count": 8
-      },
-      {
-        "actual": "common tulip",
-        "predicted": "rose",
-        "count": 7
-      },
-      {
-        "actual": "windflower",
-        "predicted": "wild geranium",
-        "count": 7
-      },
-      {
         "actual": "morning glory",
         "predicted": "wild rose",
         "count": 6
+      },
+      {
+        "actual": "wild geranium",
+        "predicted": "wild rose",
+        "count": 6
+      },
+      {
+        "actual": "wild rose",
+        "predicted": "wild geranium",
+        "count": 5
+      },
+      {
+        "actual": "wild rose",
+        "predicted": "windflower",
+        "count": 4
+      },
+      {
+        "actual": "common tulip",
+        "predicted": "magnolia",
+        "count": 4
       }
     ],
     "invalid_count": 0,
@@ -162,12 +162,12 @@
       "at_or_below_median": {
         "classes": 52,
         "test_images": 609,
-        "mean_class_recall": 0.7799834089992461
+        "mean_class_recall": 0.8375654291661079
       },
       "above_median": {
         "classes": 52,
         "test_images": 3103,
-        "mean_class_recall": 0.7886425571272224
+        "mean_class_recall": 0.8116138145121525
       }
     }
   },
@@ -224,21 +224,21 @@
       {
         "actual": "black-eyed susan",
         "predicted": "sunflower",
+        "count": 5
+      },
+      {
+        "actual": "lotus",
+        "predicted": "water lily",
         "count": 4
       },
       {
-        "actual": "wild geranium",
-        "predicted": "wild rose",
+        "actual": "wild pansy",
+        "predicted": "wild geranium",
         "count": 4
       },
       {
         "actual": "wild rose",
         "predicted": "wild geranium",
-        "count": 3
-      },
-      {
-        "actual": "common tulip",
-        "predicted": "magnolia",
         "count": 3
       }
     ],
@@ -248,12 +248,12 @@
       "at_or_below_median": {
         "classes": 52,
         "test_images": 609,
-        "mean_class_recall": 0.8951408954293569
+        "mean_class_recall": 0.8976668417053031
       },
       "above_median": {
         "classes": 52,
         "test_images": 3103,
-        "mean_class_recall": 0.8813076645523028
+        "mean_class_recall": 0.8823238759026405
       }
     },
     "visual_review": [

@@ -1,16 +1,16 @@
 actual,predicted,count,fraction_of_actual_class
-wild geranium,wild rose,10,0.04878048780487805
-pink primrose,wild rose,8,0.10126582278481013
-common tulip,rose,7,0.06140350877192982
-windflower,wild geranium,7,0.09210526315789473
 morning glory,wild rose,6,0.06741573033707865
-rose,common tulip,6,0.04477611940298507
-iris,wild geranium,6,0.02631578947368421
-wild pansy,wild geranium,5,0.16666666666666666
-carnation,rose,5,0.16129032258064516
-wild rose,morning glory,4,0.018518518518518517
-cyclamen ,common tulip,4,0.09302325581395349
-sunflower,black-eyed susan,4,0.029850746268656716
-daisy,windflower,4,0.032520325203252036
-daisy,marigold,4,0.032520325203252036
+wild geranium,wild rose,6,0.02926829268292683
+wild rose,wild geranium,5,0.023148148148148147
+wild rose,windflower,4,0.018518518518518517
+common tulip,magnolia,4,0.03508771929824561
+common tulip,rose,4,0.03508771929824561
+camellia,wild rose,4,0.10810810810810811
+rose,common tulip,4,0.029850746268656716
+azalea,carnation,4,0.1
+windflower,wild geranium,4,0.05263157894736842
+petunia,morning glory,4,0.06896551724137931
 buttercup,wild rose,4,0.05263157894736842
+wild geranium,windflower,4,0.01951219512195122
+pink primrose,wild rose,4,0.05063291139240506
+common tulip,yellow iris,3,0.02631578947368421

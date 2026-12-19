@@ -1,9 +1,9 @@
 image_id,actual_index,actual_label,predicted_index,predicted_label,confidence,correct,inference_ms,model,path
-1a5fceb2aac6ac91f9ee22,0,pink primrose,103,wild rose,0.8500276207923889,False,17.849800002295524,resnet,test/0/1a5fceb2aac6ac91f9ee22.png
-895d98ec6c75f51ecac9ec,0,pink primrose,4,wild geranium,0.3680862784385681,False,19.0477000141982,resnet,test/0/895d98ec6c75f51ecac9ec.png
-ab563581164910f57d38c6,0,pink primrose,54,lilac hibiscus,0.3179580867290497,False,21.828099997946993,resnet,test/0/ab563581164910f57d38c6.png
-f0d4565e7e5c11f224d868,0,pink primrose,75,morning glory,0.18862643837928772,False,19.187099998816848,resnet,test/0/f0d4565e7e5c11f224d868.png
-9cadfe16940a4e4d08d42c,1,hard-leaved pocket orchid,82,hibiscus,0.17374835908412933,False,19.211200007703155,resnet,test/1/9cadfe16940a4e4d08d42c.png
-34f82b2d74a384d53a1d5b,10,snapdragon,73,rose,0.21571069955825806,False,21.639899990987033,resnet,test/10/34f82b2d74a384d53a1d5b.png
-383235f3695ba34a854b71,10,snapdragon,71,azalea,0.14961321651935577,False,26.075400004629046,resnet,test/10/383235f3695ba34a854b71.png
-81b936672fb9f1db3fd2f3,10,snapdragon,94,bougainvillea,0.2299194186925888,False,16.675099992426112,resnet,test/10/81b936672fb9f1db3fd2f3.png
+1a5fceb2aac6ac91f9ee22,0,pink primrose,103,wild rose,0.8502247929573059,False,9.391699975822121,resnet,test/0/1a5fceb2aac6ac91f9ee22.png
+895d98ec6c75f51ecac9ec,0,pink primrose,4,wild geranium,0.3689187169075012,False,9.43650002591312,resnet,test/0/895d98ec6c75f51ecac9ec.png
+ab563581164910f57d38c6,0,pink primrose,54,lilac hibiscus,0.3187125027179718,False,8.805999998003244,resnet,test/0/ab563581164910f57d38c6.png
+f0d4565e7e5c11f224d868,0,pink primrose,75,morning glory,0.18856316804885864,False,8.640199957881123,resnet,test/0/f0d4565e7e5c11f224d868.png
+9cadfe16940a4e4d08d42c,1,hard-leaved pocket orchid,82,hibiscus,0.1736709475517273,False,8.6511000408791,resnet,test/1/9cadfe16940a4e4d08d42c.png
+34f82b2d74a384d53a1d5b,10,snapdragon,73,rose,0.2165061980485916,False,8.717999968212098,resnet,test/10/34f82b2d74a384d53a1d5b.png
+383235f3695ba34a854b71,10,snapdragon,71,azalea,0.1497485637664795,False,10.856799955945462,resnet,test/10/383235f3695ba34a854b71.png
+81b936672fb9f1db3fd2f3,10,snapdragon,94,bougainvillea,0.23007065057754517,False,8.479400014039129,resnet,test/10/81b936672fb9f1db3fd2f3.png

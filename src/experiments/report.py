@@ -15,6 +15,15 @@ class Exhibit:
 
 
 TITLE = "Comparative Evaluation of Convolutional Neural Networks and Vision-Language Models for Fine-Grained Flower Classification"
+TEAM = [
+    "Hagar Amr — 2305197",
+    "Mohamed Elsyed Mohamed — 2305273",
+    "Muhammad Ashraf Fathy — 2305181",
+    "Omar Elsayed — 2305057",
+    "Youssef Hesham Jadallah — 2305205",
+    "Jana Kareem — 2305283",
+    "Aya Aziz — 2305282",
+]
 SOURCES = [
     ("Alexandria National University. Deep Learning Final Project and instructor dataset.", "https://drive.google.com/drive/folders/1sP-dbbxmPKFSSk3aOuZtF3wMkvRsZz3e?usp=sharing"),
     ("Kaggle. Petals to the Metal, Flower Classification on TPU.", "https://www.kaggle.com/competitions/flower-classification-with-tpus/data"),
@@ -298,10 +307,7 @@ def build_report(profile="full"):
     title = doc.add_paragraph(TITLE, "Title")
     title.alignment = WD_ALIGN_PARAGRAPH.CENTER
     title.paragraph_format.space_before = Pt(72)
-    for line in ["Deep Learning Final Project", "Due 19 December 2026",
-                 "Team members and student IDs (administrative fields)",
-                 "Teaching assistant and department (administrative fields)",
-                 "Experimental report" if complete else "Progress report"]:
+    for line in ["Deep Learning Final Project", *TEAM]:
         p = doc.add_paragraph(line)
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
     doc.add_page_break()
@@ -390,8 +396,7 @@ def build_pdf(elements, file, complete):
     table_number = ParagraphStyle("Table number", parent=table_body, alignment=TA_RIGHT)
     story = [Paragraph("Alexandria National University", center), Spacer(1, 78), Paragraph(escape(TITLE), cover),
              Spacer(1, 25)]
-    for line in ["Deep Learning Final Project", "Due 19 December 2026", "Team members and student IDs (administrative fields)",
-                 "Teaching assistant and department (administrative fields)", "Experimental report" if complete else "Progress report"]:
+    for line in ["Deep Learning Final Project", *TEAM]:
         story.append(Paragraph(escape(line), center))
     story.append(PageBreak())
     for exhibit in elements:

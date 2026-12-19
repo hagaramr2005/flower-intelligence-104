@@ -251,7 +251,7 @@ def test_cosine_schedule_warms_up_then_decays():
 
 def test_registry_extended_runs_and_legacy_config():
     runs = {run.id: run for run in registry("full")}
-    assert len(runs) == 21
+    assert len(runs) == 22
     assert replace(runs["custom_long_noaug"], id="custom_long", augmentation=True) == runs["custom_long"]
     for arch in ("vgg", "resnet", "googlenet"):
         deep = runs[f"{arch}_deep"]

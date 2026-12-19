@@ -45,6 +45,8 @@ def registry(profile):
                        schedule="cosine", label_smoothing=0.1)
         runs.extend([frozen, fine, replace(fine, id=f"{architecture}_lr", learning_rate=0.0003),
                      replace(fine, id=f"{architecture}_wd", weight_decay=0.01), deep])
+        if architecture == "googlenet":
+            runs.append(replace(deep, id="googlenet_extended", stage="extended", learning_rate=0.0003, epochs=12))
     if profile == "smoke":
         runs = [replace(run, epochs=1, batch_size=min(16, run.batch_size), image_size=96) for run in runs]
     return runs

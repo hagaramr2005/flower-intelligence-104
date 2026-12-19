@@ -11,6 +11,8 @@ FINE = {"vgg": ("features.28",), "resnet": ("layer4.2",), "googlenet": ("incepti
 # Deeper fine-tuning: all of VGG block 5, the whole last ResNet stage, and both final Inception modules.
 DEEP = {"vgg": ("features.24", "features.26", "features.28"), "resnet": ("layer4",),
         "googlenet": ("inception5a", "inception5b")}
+# Extended fine-tuning: upper four Inception modules (4d..5b) for GoogLeNet.
+EXTENDED = {"googlenet": ("inception4d", "inception4e", "inception5a", "inception5b")}
 
 
 def tensor_layout(architecture):
@@ -77,6 +79,8 @@ def prefixes(architecture, stage):
         return (*HEADS[architecture], *FINE[architecture])
     if stage == "deep":
         return (*HEADS[architecture], *DEEP[architecture])
+    if stage == "extended":
+        return (*HEADS[architecture], *EXTENDED[architecture])
     return HEADS[architecture]
 
 

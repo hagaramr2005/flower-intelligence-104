@@ -6,37 +6,37 @@
     "googlenet"
   ],
   "weights": [
-    0.2041189214732062,
-    0.26836003938588254,
-    0.28241137153433393,
-    0.24510966760657726
+    0.2014700853328033,
+    0.2648775510117777,
+    0.2787465400626514,
+    0.25490582359276753
   ],
   "chosen_method": "weighted_soft",
   "metrics": {
     "hard": {
-      "accuracy": 0.9010989010989011,
-      "macro_f1": 0.8835412950996772,
-      "macro_precision": 0.9078045628665945,
-      "macro_recall": 0.8712579114023122,
-      "weighted_f1": 0.8980595262610761,
+      "accuracy": 0.9065934065934066,
+      "macro_f1": 0.8997611790314247,
+      "macro_precision": 0.9226140112154587,
+      "macro_recall": 0.8868781511188092,
+      "weighted_f1": 0.9044616634342443,
       "invalid_rate": 0.0,
       "images": 2548
     },
     "soft": {
-      "accuracy": 0.902668759811617,
-      "macro_f1": 0.8869687265988259,
-      "macro_precision": 0.9094430173447244,
-      "macro_recall": 0.8754783729579484,
-      "weighted_f1": 0.8997027093925384,
+      "accuracy": 0.9050235478806907,
+      "macro_f1": 0.8981832503427322,
+      "macro_precision": 0.9228690847262483,
+      "macro_recall": 0.883854043083394,
+      "weighted_f1": 0.902903676273075,
       "invalid_rate": 0.0,
       "images": 2548
     },
     "weighted_soft": {
-      "accuracy": 0.9069858712715856,
-      "macro_f1": 0.8957906525537437,
-      "macro_precision": 0.9229806381407271,
-      "macro_recall": 0.8834842703786338,
-      "weighted_f1": 0.9045521465995516,
+      "accuracy": 0.9085557299843015,
+      "macro_f1": 0.902916067671608,
+      "macro_precision": 0.9255636028534346,
+      "macro_recall": 0.8901633748728803,
+      "weighted_f1": 0.906371413952281,
       "invalid_rate": 0.0,
       "images": 2548
     }
@@ -45,6 +45,6 @@
     "custom_cnn": "checkpoints/custom_cnn/full/custom_long_noaug/epoch-028.pt",
     "vgg": "checkpoints/vgg/full/vgg_deep/epoch-006.pt",
     "resnet": "checkpoints/resnet/full/resnet_deep/epoch-008.pt",
-    "googlenet": "checkpoints/googlenet/full/googlenet_deep/epoch-008.pt"
+    "googlenet": "checkpoints/googlenet/full/googlenet_extended/epoch-010.pt"
   }
 }
